@@ -573,7 +573,7 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w500/vCHN0OTeo6gprdDTGuB9YH0M5W7.jpg"
+   "poster": "https://i.mydramalist.com/mO1Oqb_4c.jpg?v=1"
   },
   {
     "year": "2025",
@@ -813,7 +813,7 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/original/apDkL8pCpNw5U7EziC0fJeSZVpH.jpg"
+    "poster": "https://artworks.thetvdb.com/banners/v4/series/461629/posters/67d9b00a5c13d.jpg"
   },
   {
     "year": "2025",
@@ -1085,7 +1085,7 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/81O5oA_4c.jpg?v=1"
+    "poster": null
   },
   {
     "year": "2025",
@@ -1537,7 +1537,7 @@ export const titles = [
   },
   {
     "year": "2025",
-    "name": "Mu The Luv",
+    "name": "MuTeLuv: Hello, Is This Love?",
     "type": "serie",
     "episodes": 4,
     "episodesNote": null,
@@ -3125,7 +3125,7 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://artworks.thetvdb.com/banners/v4/series/481723/posters/6a9780a427d41.jpg"
+    "poster": "https://aznovel.com/wp-content/uploads/2026/06/Lucky_One_By_Zezeho-1.jpeg"
   },
   {
     "year": "2027",
