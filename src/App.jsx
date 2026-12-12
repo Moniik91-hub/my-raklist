@@ -1,0 +1,163 @@
+import { useEffect, useMemo, useState } from 'react'
+import { titles } from './data/titles'
+import './App.css'
+import logo from './assets/logo.png'
+import { supabase } from './supabase'
+
+function App() {
+  const [user, setUser] = useState(null)
+  const [email, setEmail] = useState('')
+  const [password, setPassword] = useState('')
+  const [panel, setPanel] = useState('')
+  const [theme, setTheme] = useState(localStorage.getItem('theme')||'dark')
+  const [notify, setNotify] = useState(localStorage.getItem('notify')==='1')
+  const [menu, setMenu] = useState(false)
+  const [avatar, setAvatar] = useState('')
+  const [username, setUsername] = useState('')
+  const [search, setSearch] = useState('')
+  const [type, setType] = useState('todos')
+  const [year, setYear] = useState('todos')
+  const [sort, setSort] = useState('relevancia')
+  const [watched, setWatched] = useState(() => JSON.parse(localStorage.getItem('watched') || '{}'))
+  const [selected, setSelected] = useState(null)
+  const [status, setStatus] = useState(() => JSON.parse(localStorage.getItem('status') || '{}'))
+  const [notes, setNotes] = useState(() => JSON.parse(localStorage.getItem('notes') || '{}'))
+  const [ratings, setRatings] = useState(() => JSON.parse(localStorage.getItem('ratings') || '{}'))
+
+  const filtered = useMemo(() => {
+    const list = titles.filter(t =>
+      t.name.toLowerCase().includes(search.toLowerCase()) && (type==='todos'||t.type===type||(status[`${t.name}-${t.year}`]||'Pendiente')===type||(type==='En emisión'&&t.airing)) && (year==='todos'||t.year===year)
+    )
+    if (sort==='az') return [...list].sort((a,b)=>a.name.localeCompare(b.name))
+    if (sort==='za') return [...list].sort((a,b)=>b.name.localeCompare(a.name))
+    if (sort==='fecha') return [...list].sort((a,b)=>(b.premiereDate||'').localeCompare(a.premiereDate||''))
+    if (sort==='fecha-vieja') return [...list].sort((a,b)=>(a.premiereDate||'9999').localeCompare(b.premiereDate||'9999'))
+    return list
+  }, [search,type,year,status,sort])
+
+  function toggleEpisode(title, episode) {
+    const key = `${title.name}-${title.year}-${episode}`
+    const next = { ...watched }
+    if (watched[key]) {
+      next[key] = false
+    } else {
+      Array.from({length:episode},(_,i)=>i+1).forEach(ep=>{ next[`${title.name}-${title.year}-${ep}`]=true })
+    }
+    setWatched(next)
+    localStorage.setItem('watched', JSON.stringify(next))    
+    if (title.episodes) {
+      const seen = Array.from({length:title.episodes},(_,i)=>i+1).filter(ep=>next[`${title.name}-${title.year}-${ep}`]).length
+      if (seen===title.episodes) saveStatus(title,'Vista')
+      else if (seen>0) saveStatus(title,'Viendo')
+    }
+  }
+
+  function rate(title, stars) {
+    const key = `${title.name}-${title.year}`
+    const next = { ...ratings, [key]: stars }
+    setRatings(next)
+    localStorage.setItem('ratings', JSON.stringify(next))
+  }
+
+    function saveStatus(title, value) {
+    const key = `${title.name}-${title.year}`
+    const next = { ...status, [key]: value }
+    setStatus(next); localStorage.setItem('status', JSON.stringify(next))
+    if (value === 'Vista' && title.episodes) {
+      const nextWatched = { ...watched }
+      Array.from({length:title.episodes},(_,i)=>i+1).forEach(ep=>{ nextWatched[`${key}-${ep}`]=true })
+      setWatched(nextWatched); localStorage.setItem('watched', JSON.stringify(nextWatched))
+    }
+  }
+  function saveNote(title, value) {
+    const key = `${title.name}-${title.year}`
+        const next = { ...notes, [key]: value }
+    setNotes(next); localStorage.setItem('notes', JSON.stringify(next))
+  }
+  function airedNow(title) {
+    if (!title.airedEpisodes) return null
+    const base = new Date('2026-12-10T00:00:00')
+    const weeks = Math.max(0, Math.floor((Date.now() - base) / (7*24*60*60*1000)))
+    return Math.min(title.episodes || title.airedEpisodes, title.airedEpisodes + weeks)
+  }
+  function progress(title) {
+    if (!title.episodes) return ''
+    const seen = Array.from({length:title.episodes},(_,i)=>i+1).filter(ep=>watched[`${title.name}-${title.year}-${ep}`]).length
+    return `${seen}/${title.episodes} vistos`
+  }
+
+  useEffect(() => { supabase.auth.getUser().then(async ({data}) => { setUser(data.user); if(data.user){ const {data:p}=await supabase.from('profiles').select('*').eq('id',data.user.id).single(); if(p){setUsername(p.username||''); setAvatar(p.avatar_url||'')}} }) }, [])
+  async function signUp() {
+    const { data, error } = await supabase.auth.signUp({ email, password })
+    if (error) return alert(error.message)
+    if (data.user) await supabase.from('profiles').insert({ id: data.user.id, username, email })
+    alert('Cuenta creada. Revisa tu correo.')
+  }
+  async function signIn() {
+    let loginEmail = email; if (!email.includes('@')) { const {data:p} = await supabase.from('profiles').select('email').eq('username', email).single(); loginEmail = p?.email || email } const { data, error } = await supabase.auth.signInWithPassword({ email: loginEmail, password })
+    if (error) return alert(error.message)
+    setUser(data.user); const {data:prof}=await supabase.from('profiles').select('*').eq('id',data.user.id).single(); if(prof){setUsername(prof.username||''); setAvatar(prof.avatar_url||'')} await supabase.from('profiles').upsert({id:data.user.id, username: username || 'Moniik_91', email:data.user.email})
+  }
+  async function uploadAvatar(e) {
+    const file = e.target.files[0]; if (!file || !user) return
+    const path = `${user.id}/${file.name}`
+    const {error:upError}=await supabase.storage.from('avatars').upload(path, file, { upsert: true }); if(upError) return alert(upError.message)
+    const { data } = supabase.storage.from('avatars').getPublicUrl(path)
+    const {error:pError}=await supabase.from('profiles').upsert({ id: user.id, username, email:user.email, avatar_url: data.publicUrl }); if(pError) return alert(pError.message)
+    setAvatar(data.publicUrl); alert('Foto guardada')
+  }
+
+  if (!user) return (<main className="app"><header className="header"><img src={logo} alt="My Raklist" /><div><h1>My Raklist</h1><p>Tu lista de GLs tailandeses</p></div></header><section className="auth-page"><input placeholder="Usuario (solo al crear cuenta)" value={username} onChange={e=>setUsername(e.target.value)} /><input placeholder="Correo o usuario" value={email} onChange={e=>setEmail(e.target.value)} /><input type="password" placeholder="Contraseña" value={password} onChange={e=>setPassword(e.target.value)} /><button onClick={signUp}>Crear cuenta</button><button onClick={signIn}>Entrar</button></section></main>)
+  return (
+    <main className="app">
+      <header className="header"><img src={logo} alt="My Raklist" /><div><h1>My Raklist</h1><p>Tu lista de GLs tailandeses</p></div></header>
+      <section className="auth"><button onClick={()=>setMenu(!menu)}>{avatar && <img className="avatar small" src={avatar} alt="Perfil" />} {username || 'Mi perfil'} ▾</button>{menu && <div className="menu">{avatar && <img className="avatar" src={avatar} alt="Foto de perfil" />}<p>Hola, {username || 'Mi perfil'}</p><label className="change-photo">Cambiar foto<input type="file" accept="image/*" onChange={uploadAvatar} hidden /></label><button onClick={()=>setPanel('cuenta')}>Mi Cuenta</button><button onClick={()=>setPanel('ajustes')}>Ajustes</button><button onClick={()=>setPanel('acerca')}>Acerca de</button>{panel && <section className="panel"><button onClick={()=>setPanel('')}>×</button>{panel==='cuenta' && <><h2>Mi Cuenta</h2><p>{username}</p><p>{user.email}</p></>}{panel==='ajustes' && <><h2>Ajustes</h2><label>Usuario <input value={username} onChange={e=>setUsername(e.target.value)} /></label><button onClick={async()=>{await supabase.from('profiles').update({username}).eq('id',user.id);alert('Cambios guardados'); setPanel('')}}>Guardar usuario</button><button onClick={async()=>{const p=prompt('Nueva contraseña'); if(p){const {error}=await supabase.auth.updateUser({password:p}); alert(error?error.message:'Contraseña cambiada')}}}>Cambiar contraseña</button><label><input type="checkbox" checked={theme==='light'} onChange={e=>{const t=e.target.checked?'light':'dark';setTheme(t);localStorage.setItem('theme',t);document.body.classList.toggle('light',t==='light')}} /> Tema claro</label><label><input type="checkbox" checked={notify} onChange={e=>{setNotify(e.target.checked);localStorage.setItem('notify',e.target.checked?'1':'0')}} /> Notificaciones de capítulos nuevos</label></>}{panel==='acerca' && <><h2>Acerca de</h2><p>My Raklist — tu lista de GLs tailandeses 💜</p></>}</section>}
+<button onClick={async()=>{await supabase.auth.signOut();setUser(null)}}>Salir</button></div>}</section>
+            <section className="summary"><div className="ring" style={{'--p': Math.round(Object.values(watched).filter(Boolean).length / Math.max(1,titles.reduce((a,t)=>a+(t.episodes||0),0)) * 100)}}><span>{Math.round(Object.values(watched).filter(Boolean).length / Math.max(1,titles.reduce((a,t)=>a+(t.episodes||0),0)) * 100)}%</span></div><div><h2>Mi colección GL</h2><p>{Object.values(status).filter(v=>v==='Vista').length} de {titles.length} series terminadas</p><p>✦ Enfoque en GL tailandés — agrega cualquier título que quieras.</p></div></section>
+      <input placeholder="Buscar GL..." value={search} onChange={e => setSearch(e.target.value)} />
+      <div className="chips">{['Todas','En emisión','Viendo','Pendiente','Vista','serie','película'].map(c=><button key={c} onClick={()=>setType(c==='Todas'?'todos':c)}>{c==='serie'?'Series':c==='película'?'Películas':c}</button>)}</div>
+      <div className="filters">
+        <select value={type} onChange={e=>setType(e.target.value)}><option value="todos">Series y películas</option><option value="serie">Series</option><option value="película">Películas</option><option value="miniserie">Miniseries</option></select>
+<select value={sort} onChange={e=>setSort(e.target.value)}><option value="relevancia">Relevancia</option><option value="az">A-Z</option><option value="za">Z-A</option><option value="fecha">Fecha de emisión: recientes</option><option value="fecha-vieja">Fecha de emisión: antiguas</option></select>      </div>
+      <p>{filtered.length} títulos</p>
+            <section className="grid">
+        {filtered.map(title => {
+          const key = `${title.name}-${title.year}`
+          return (
+            <article className="card" key={key} onClick={() => setSelected(title)}>
+<button className={status[key]==='Vista'?'check seen':'check'} onClick={e=>{e.stopPropagation(); saveStatus(title,status[key]==='Vista'?'Pendiente':'Vista')}}>✓</button><div className="poster">{title.poster ? <img src={title.poster} alt={title.name} /> : title.name.slice(0,2).toUpperCase()}</div><h2>{title.name}</h2>{title.airing && <p className="airing-badge">En emisión · capítulo nuevo: {title.airingDay}</p>}              <p>{title.episodes ? `${title.episodes} episodios` : title.episodesNote || 'Episodios por confirmar'}</p><p>{progress(title)}</p><p>{status[key] || 'Pendiente'}</p>
+              <div>
+                {[1,2,3,4,5].map(star => (
+                  <button key={star} onClick={e => {e.stopPropagation(); rate(title, star)}}>
+                    {ratings[key] >= star ? '★' : '☆'}
+                  </button>
+                ))}
+              </div>
+            </article>
+          )
+        })}
+      </section>
+    {selected && (
+        <div className="detail" onClick={() => setSelected(null)}>
+          <div className="detail-card" onClick={e => e.stopPropagation()}>
+            <button className="close" onClick={() => setSelected(null)}>×</button>
+<div className="poster">{selected.poster ? <img src={selected.poster} alt={selected.name} /> : selected.name.slice(0,2).toUpperCase()}</div>            <h2>{selected.name}</h2>
+            <p>{selected.year} · {selected.type}</p>
+            <p>{selected.episodes ? `${selected.episodes} episodios` : selected.episodesNote || 'Episodios por confirmar'}</p>
+            <p><strong>Dónde ver:</strong> {selected.watchOn || 'Por confirmar'}</p>
+            {selected.pairing && <p><strong>Pareja:</strong> {selected.pairing}</p>}
+            {selected.premiereDate && <p><strong>Estreno:</strong> {selected.premiereDate}</p>}{selected.airing && <><p className="airing"><strong>En emisión</strong> — capítulo nuevo cada {selected.airingDay}, {selected.airingTimeTH} (hora de Tailandia)</p>{selected.airedEpisodes && <p>{airedNow(selected)} episodios emitidos hasta ahora de {selected.episodes} anunciados.</p>}</>}
+            {selected.synopsis && <p>{selected.synopsis}</p>}
+            {selected.episodes && <div className="episodes detail-episodes">{Array.from({length:selected.episodes},(_,i)=>i+1).map(ep=><button key={ep} className={watched[`${selected.name}-${selected.year}-${ep}`]?'seen':''} onClick={() => toggleEpisode(selected,ep)}>{ep}</button>)}</div>}
+            <h3>MI ESTADO</h3><div className="status-row">
+              {['Pendiente','Viendo','Vista'].map(v => <button key={v} className={status[`${selected.name}-${selected.year}`]===v?'seen':''} onClick={() => saveStatus(selected,v)}>{v}</button>)}
+            </div>
+            <h3>MI CALIFICACIÓN</h3><div className="stars">{[1,2,3,4,5].map(star=><button key={star} onClick={() => rate(selected,star)}>{ratings[`${selected.name}-${selected.year}`]>=star?'★':'☆'}</button>)}</div><h3>MI NOTA</h3><textarea placeholder="Lo que quieras recordar de este título..." value={notes[`${selected.name}-${selected.year}`] || ''} onChange={e => saveNote(selected,e.target.value)} />
+          </div>
+        </div>
+      )}
+    </main>
+  )
+}
+
+export default App
