@@ -26,7 +26,7 @@ function App() {
 
   const filtered = useMemo(() => {
     const list = titles.filter(t =>
-t.name.toLowerCase().includes(search.toLowerCase()) && (type==='todos'||t.type===type||(status[`${t.name}-${t.year}`]||'Pendiente')===type||(type==='En emisión'&&t.airing)||(type==='Próximamente'&&(!t.poster||t.poster==='/proximamente.png'||['2027','Sin fecha','Cancelada'].includes(t.year)))) && (year==='todos'||t.year===year)    )
+(t.name+' '+(t.pairing||'')).toLowerCase().includes(search.toLowerCase()) && (type==='todos'||t.type===type||(status[`${t.name}-${t.year}`]||'Pendiente')===type||(type==='En emisión'&&t.airing)||(type==='Próximamente'&&(!t.poster||t.poster==='/proximamente.png'||['2027','Sin fecha','Cancelada'].includes(t.year)))) && (year==='todos'||t.year===year)    )
     if (sort==='az') return [...list].sort((a,b)=>a.name.localeCompare(b.name))
     if (sort==='za') return [...list].sort((a,b)=>b.name.localeCompare(a.name))
     if (sort==='fecha') return [...list].sort((a,b)=>(b.premiereDate||'').localeCompare(a.premiereDate||''))

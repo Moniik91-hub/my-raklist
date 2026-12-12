@@ -445,7 +445,7 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w342/oAupsU3tgxmv0bnVj9DJSEI779Y.jpg"
+    "poster": "https://pic8.iqiyipic.com/image/20251008/c4/8e/a_100588172_m_601_en_m1_260_360.jpg"
   },
   {
     "year": "2024",
