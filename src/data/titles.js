@@ -408,7 +408,7 @@ export const titles = [
     "watchOn": "YouTube (GMMTV OFFICIAL) / Viu",
     "watchSource": "https://en.wikipedia.org/wiki/Pluto_(Thai_TV_series)",
     "synopsis": "Ai-oon debe terminar con May, la novia secreta de su hermana gemela, tras un accidente que deja a esta en coma. Al conocer a May, una mujer ciega, no puede cumplir el encargo y finge ser su hermana mientras nacen sentimientos reales.",
-    "pairing": "Tipnaree Weerawatnodom (Ai-oon) y Rachanun Mahawan (May)",
+    "pairing": "Namtan Tipnaree Weerawatnodom (Ai-oon) y Film Rachanun Mahawan (May)",
     "premiereDate": "2024-10-19",
     "airing": false,
     "airingDay": null,
@@ -2386,7 +2386,7 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/kA7pXd_4_c.jpg"
+    "poster": "https://i.mydramalist.com/KpR2p8_4f.jpg"
   },
   {
     "year": "2026",
@@ -2896,7 +2896,7 @@ export const titles = [
     "watchOn": "Por confirmar",
     "watchSource": "https://en.asiangl.com/tag/namtanfilm/",
     "synopsis": "Una agente de una organización secreta debe proteger a una secretaria en peligro, aunque en su trabajo están prohibidos los vínculos personales.",
-    "pairing": "NamtanFilm",
+    "pairing": "Namtan Tipnaree Weerawatnodom & Film Rachanun Mahawan",
     "premiereDate": null,
     "airing": false,
     "airingDay": null,
