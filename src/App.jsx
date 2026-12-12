@@ -23,7 +23,7 @@ function App() {
   const [status, setStatus] = useState(() => JSON.parse(localStorage.getItem('status') || '{}'))
   const [notes, setNotes] = useState(() => JSON.parse(localStorage.getItem('notes') || '{}'))
   const [ratings, setRatings] = useState(() => JSON.parse(localStorage.getItem('ratings') || '{}'))
-
+useEffect(()=>{ if(user) supabase.from('profiles').update({progress:{watched,status,ratings,notes}}).eq('id',user.id) },[watched,status,ratings,notes,user])
   const filtered = useMemo(() => {
     const list = titles.filter(t =>
 (t.name+' '+(t.pairing||'')).toLowerCase().includes(search.toLowerCase()) && (type==='todos'||t.type===type||(status[`${t.name}-${t.year}`]||'Pendiente')===type||(type==='En emisión'&&t.airing)||(type==='Próximamente'&&(!t.poster||t.poster==='/proximamente.png'||['2027','Sin fecha','Cancelada'].includes(t.year)))) && (year==='todos'||t.year===year)    )
@@ -85,7 +85,7 @@ function App() {
     return `${seen}/${title.episodes} vistos`
   }
 
-  useEffect(() => { supabase.auth.getUser().then(async ({data}) => { setUser(data.user); if(data.user){ const {data:p}=await supabase.from('profiles').select('*').eq('id',data.user.id).single(); if(p){setUsername(p.username||''); setAvatar(p.avatar_url||'')}} }) }, [])
+  useEffect(() => { supabase.auth.getUser().then(async ({data}) => { setUser(data.user); if(data.user){ const {data:p}=await supabase.from('profiles').select('*').eq('id',data.user.id).single(); if(p){setUsername(p.username||''); setAvatar(p.avatar_url||''); if(p.progress&&Object.keys(p.progress).length){setWatched(p.progress.watched||{});setStatus(p.progress.status||{});setRatings(p.progress.ratings||{});setNotes(p.progress.notes||{})})}} }) }, [])
   async function signUp() {
     const { data, error } = await supabase.auth.signUp({ email, password })
     if (error) return alert(error.message)
