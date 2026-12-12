@@ -8,6 +8,7 @@ function App() {
   const [user, setUser] = useState(null)
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
+  const [showPass, setShowPass] = useState(false)
   const [panel, setPanel] = useState('')
   const [theme, setTheme] = useState(localStorage.getItem('theme')||'dark')
   const [notify, setNotify] = useState(localStorage.getItem('notify')==='1')
@@ -23,7 +24,7 @@ function App() {
   const [status, setStatus] = useState(() => JSON.parse(localStorage.getItem('status') || '{}'))
   const [notes, setNotes] = useState(() => JSON.parse(localStorage.getItem('notes') || '{}'))
   const [ratings, setRatings] = useState(() => JSON.parse(localStorage.getItem('ratings') || '{}'))
-useEffect(()=>{ if(user) supabase.from('profiles').update({progress:{watched,status,ratings,notes}}).eq('id',user.id) },[watched,status,ratings,notes,user])
+useEffect(()=>{ if(user&&Object.keys(watched).length) supabase.from('profiles').update({progress:{watched,status,ratings,notes}}).eq('id',user.id) },[watched,status,ratings,notes,user])
   const filtered = useMemo(() => {
     const list = titles.filter(t =>
 (t.name+' '+(t.pairing||'')).toLowerCase().includes(search.toLowerCase()) && (type==='todos'||t.type===type||(status[`${t.name}-${t.year}`]||'Pendiente')===type||(type==='En emisión'&&t.airing)||(type==='Próximamente'&&(!t.poster||t.poster==='/proximamente.png'||['2027','Sin fecha','Cancelada'].includes(t.year)))) && (year==='todos'||t.year===year)    )
@@ -106,7 +107,7 @@ useEffect(()=>{ if(user) supabase.from('profiles').update({progress:{watched,sta
     setAvatar(data.publicUrl); alert('Foto guardada')
   }
 
-  if (!user) return (<main className="app"><header className="header"><img src={logo} alt="My Raklist" /><div><h1>My Raklist</h1><p>Tu lista de GLs tailandeses</p></div></header><section className="auth-page"><input placeholder="Usuario (solo al crear cuenta)" value={username} onChange={e=>setUsername(e.target.value)} /><input placeholder="Correo o usuario" value={email} onChange={e=>setEmail(e.target.value)} /><input type="password" placeholder="Contraseña" value={password} onChange={e=>setPassword(e.target.value)} /><button onClick={signUp}>Crear cuenta</button><button onClick={signIn}>Entrar</button></section></main>)
+  if (!user) return (<main className="app"><header className="header"><img src={logo} alt="My Raklist" /><div><h1>My Raklist</h1><p>Tu lista de GLs tailandeses</p></div></header><section className="auth-page"><input placeholder="Usuario (solo al crear cuenta)" value={username} onChange={e=>setUsername(e.target.value)} /><input placeholder="Correo o usuario" value={email} onChange={e=>setEmail(e.target.value)} /><input type={showPass?"text":"password"} placeholder="Contraseña" value={password} onChange={e=>setPassword(e.target.value)} /><button type="button" onClick={()=>setShowPass(!showPass)}>{showPass?"Ocultar":"Mostrar"} contraseña</button><button onClick={signUp}>Crear cuenta</button><button onClick={signIn}>Entrar</button></section></main>)
   return (
     <main className="app">
       <header className="header"><img src={logo} alt="My Raklist" /><div><h1>My Raklist</h1><p>Tu lista de GLs tailandeses</p></div></header>
