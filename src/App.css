@@ -123,3 +123,5 @@ body{background:#1d102b;color:#f5f0ff}
 .panel-card{max-width:520px;margin:60px auto}
 .panel label{display:flex;align-items:center;gap:12px;text-align:left}
 .panel input[type="checkbox"]{width:20px;height:20px}
+*{box-sizing:border-box}
+.search{width:100%}
