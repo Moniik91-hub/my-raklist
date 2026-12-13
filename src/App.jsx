@@ -86,7 +86,8 @@ useEffect(()=>{ if(user&&Object.keys(watched).length) supabase.from('profiles').
     return `${seen}/${title.episodes} vistos`
   }
 
-useEffect(() => { supabase.auth.getUser().then(async ({data}) => { setUser(data.user); if(data.user){ const {data:p}=await supabase.from('profiles').select('*').eq('id',data.user.id).single(); if(p){setUsername(p.username||''); setAvatar(p.avatar_url||''); if(p.progress&&Object.keys(p.progress).length){setWatched(p.progress.watched||{});setStatus(p.progress.status||{});setRatings(p.progress.ratings||{});setNotes(p.progress.notes||{})}}}} }) }, [])  async function signUp() {
+useEffect(() => { supabase.auth.getUser().then(async ({data}) => { setUser(data.user); if(data.user){ const {data:p}=await supabase.from('profiles').select('*').eq('id',data.user.id).single(); if(p){setUsername(p.username||''); setAvatar(p.avatar_url||''); if(p.progress&&Object.keys(p.progress).length){setWatched(p.progress.watched||{});setStatus(p.progress.status||{});setRatings(p.progress.ratings||{});setNotes(p.progress.notes||{})}}} }) }, [])  
+  async function signUp() {
     const { data, error } = await supabase.auth.signUp({ email, password })
     if (error) return alert(error.message)
     if (data.user) await supabase.from('profiles').insert({ id: data.user.id, username, email })
