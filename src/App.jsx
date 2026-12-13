@@ -24,7 +24,7 @@ function App() {
   const [status, setStatus] = useState(() => JSON.parse(localStorage.getItem('status') || '{}'))
   const [notes, setNotes] = useState(() => JSON.parse(localStorage.getItem('notes') || '{}'))
   const [ratings, setRatings] = useState(() => JSON.parse(localStorage.getItem('ratings') || '{}'))
-useEffect(()=>{ if(user&&Object.keys(watched).length) supabase.from('profiles').update({progress:{watched,status,ratings,notes}}).eq('id',user.id) },[watched,status,ratings,notes,user])
+useEffect(()=>{ if(user&&Object.keys(watched).length) supabase.from('profiles').update({progress:{watched,status,ratings,notes}}).eq('id',user.id) .then(({error})=>{if(error)alert(error.message)}) },[watched,status,ratings,notes,user]) 
   const filtered = useMemo(() => {
     const list = titles.filter(t =>
 (t.name+' '+(t.pairing||'')).toLowerCase().includes(search.toLowerCase()) && (type==='todos'||t.type===type||(status[`${t.name}-${t.year}`]||'Pendiente')===type||(type==='En emisión'&&t.airing)||(type==='Próximamente'&&(!t.poster||t.poster==='/proximamente.png'||['2027','Sin fecha','Cancelada'].includes(t.year)))) && (year==='todos'||t.year===year)    )
