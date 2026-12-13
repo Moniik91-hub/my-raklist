@@ -133,3 +133,4 @@ body{background:#1d102b;color:#f5f0ff}
 .aviso strong{color:#e9c46a}
 textarea{min-height:90px;padding:12px;border-radius:12px}
 .panel{overflow-y:auto;max-height:92vh}
+.top{position:fixed;right:18px;bottom:18px;width:52px;height:52px;border-radius:50%;font-size:24px;z-index:50}

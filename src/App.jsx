@@ -91,7 +91,7 @@ useEffect(() => { supabase.auth.getUser().then(async ({data}) => { setUser(data.
     const { data, error } = await supabase.auth.signUp({ email, password })
     if (error) return alert(error.message)
     if (data.user) await supabase.from('profiles').insert({ id: data.user.id, username, email })
-    alert('Cuenta creada. Revisa tu correo.')
+    alert('Cuenta creada. Ya puedes iniciar sesión.')
   }
   async function signIn() {
     let loginEmail = email; if (!email.includes('@')) { const {data:p} = await supabase.from('profiles').select('email').eq('username', email).single(); loginEmail = p?.email || email } const { data, error } = await supabase.auth.signInWithPassword({ email: loginEmail, password })
@@ -156,7 +156,7 @@ useEffect(() => { supabase.auth.getUser().then(async ({data}) => { setUser(data.
           </div>
         </div>
       )}
-    </main>
+    <button className="top" onClick={()=>window.scrollTo({top:0,behavior:'smooth'})}>↑</button></main>
   )
 }
 
