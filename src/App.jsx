@@ -27,7 +27,7 @@ function App() {
 useEffect(()=>{ if(user&&Object.keys(watched).length) supabase.from('profiles').update({progress:{watched,status,ratings,notes}}).eq('id',user.id) .then(({error})=>{if(error)alert(error.message)}) },[watched,status,ratings,notes,user]) 
   const filtered = useMemo(() => {
     const list = titles.filter(t =>
-(t.name+' '+(t.pairing||'')).toLowerCase().includes(search.toLowerCase()) && (type==='todos'||t.type===type||(status[`${t.name}-${t.year}`]||'Pendiente')===type||(type==='En emisión'&&t.airing)||(type==='Próximamente'&&(!t.poster||t.poster==='/proximamente.png'||['2027','Sin fecha','Cancelada'].includes(t.year)))) && (year==='todos'||t.year===year)    )
+(t.name+' '+(t.titleEs||'')+' '+(t.pairing||'')).toLowerCase().includes(search.toLowerCase()) && (type==='todos'||t.type===type||(status[`${t.name}-${t.year}`]||'Pendiente')===type||(type==='En emisión'&&t.airing)||(type==='Próximamente'&&(!t.poster||t.poster==='/proximamente.png'||['2027','Sin fecha','Cancelada'].includes(t.year)))) && (year==='todos'||t.year===year)    )
     if (sort==='az') return [...list].sort((a,b)=>a.name.localeCompare(b.name))
     if (sort==='za') return [...list].sort((a,b)=>b.name.localeCompare(a.name))
     if (sort==='fecha') return [...list].sort((a,b)=>(b.premiereDate||'').localeCompare(a.premiereDate||''))
@@ -141,7 +141,7 @@ useEffect(() => { supabase.auth.getUser().then(async ({data}) => { setUser(data.
         <div className="detail" onClick={() => setSelected(null)}>
           <div className="detail-card" onClick={e => e.stopPropagation()}>
             <button className="close" onClick={() => setSelected(null)}>×</button>
-<div className="poster">{selected.poster ? <img src={selected.poster} alt={selected.name} /> : selected.name.slice(0,2).toUpperCase()}</div>            <h2>{selected.name}</h2>
+<div className="poster">{selected.poster ? <img src={selected.poster} alt={selected.name} /> : selected.name.slice(0,2).toUpperCase()}</div>            <h2>{selected.name}</h2>{selected.titleEs && <p><strong>Título en español:</strong> {selected.titleEs}</p>}
             <p>{selected.year} · {selected.type}</p>
             <p>{selected.episodes ? `${selected.episodes} episodios` : selected.episodesNote || 'Episodios por confirmar'}</p>
             <p><strong>Dónde ver:</strong> {selected.watchOn || 'Por confirmar'}</p>
