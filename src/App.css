@@ -131,3 +131,5 @@ body{background:#1d102b;color:#f5f0ff}
 .aviso h3{color:#d4af37;margin-top:0}
 .aviso p{line-height:1.55;font-size:15px}
 .aviso strong{color:#e9c46a}
+textarea{min-height:90px;padding:12px;border-radius:12px}
+.panel{overflow-y:auto;max-height:92vh}
