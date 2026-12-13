@@ -141,3 +141,7 @@ textarea{min-height:90px;padding:12px;border-radius:12px}
 .heart,.want{top:8px;width:36px;height:36px}
 .heart{left:8px}
 .want{left:52px}
+.heart,.want,.check{top:8px!important;width:36px!important;height:36px!important}
+.heart{left:8px!important}
+.want{left:50%!important;transform:translateX(-50%)}
+.check{right:8px!important}
