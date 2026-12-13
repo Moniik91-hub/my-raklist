@@ -127,3 +127,7 @@ body{background:#1d102b;color:#f5f0ff}
 .search{width:100%}
 @media(max-width:700px){body{overflow-x:hidden}.header{flex-wrap:wrap;justify-content:center;text-align:center}.header img{width:80px;height:80px}.header h1{font-size:52px}.summary{flex-direction:column;text-align:center;padding:20px}.summary h2{font-size:32px}.ring{width:120px;height:120px}.search,.filters select{max-width:100%}}
 @media(max-width:700px){.header{margin-top:64px}}
+.aviso{background:rgba(255,255,255,.06);border:1px solid rgba(212,175,55,.45);border-radius:16px;padding:20px 22px;margin-top:18px;text-align:left}
+.aviso h3{color:#d4af37;margin-top:0}
+.aviso p{line-height:1.55;font-size:15px}
+.aviso strong{color:#e9c46a}
