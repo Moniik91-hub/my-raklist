@@ -870,7 +870,7 @@ export const titles = [
     "year": "2025",
     "name": "(Your) Apple",
     "titleEs": "(Tu) manzana",
-    "type": "serie",
+    "type": "miniserie",
     "episodes": 33,
     "episodesNote": null,
     "watchOn": "YouTube (Kongthup Channel)",
