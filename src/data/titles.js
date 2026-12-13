@@ -2,7 +2,7 @@ export const titles = [
   {
     "year": "2010",
     "name": "Yes Or No",
-    "titleEs": "Yes Or No",
+    "titleEs": "Sí o no",
     "type": "película",
     "episodes": 1,
     "episodesNote": null,
@@ -19,7 +19,7 @@ export const titles = [
   {
     "year": "2012",
     "name": "Yes Or No 2",
-    "titleEs": "Yes Or No 2",
+    "titleEs": "Sí o no 2",
     "type": "película",
     "episodes": 1,
     "episodesNote": null,
@@ -36,7 +36,7 @@ export const titles = [
   {
     "year": "2015",
     "name": "Yes Or No 2.5",
-    "titleEs": "Yes Or No 2.5",
+    "titleEs": "Sí o no 2.5",
     "type": "película",
     "episodes": 1,
     "episodesNote": null,
@@ -87,7 +87,7 @@ export const titles = [
   {
     "year": "2022",
     "name": "GAP The Series",
-    "titleEs": "GAP The Series",
+    "titleEs": "GAP: La serie",
     "type": "serie",
     "episodes": 12,
     "episodesNote": null,
@@ -121,7 +121,7 @@ export const titles = [
   {
     "year": "2023",
     "name": "Show Me Love",
-    "titleEs": "Show Me Love",
+    "titleEs": "Muéstrame amor",
     "type": "serie",
     "episodes": 9,
     "episodesNote": null,
@@ -155,7 +155,7 @@ export const titles = [
   {
     "year": "2023",
     "name": "Lucky My Love",
-    "titleEs": "Lucky My Love",
+    "titleEs": "Mi amor de la suerte",
     "type": "serie",
     "episodes": 5,
     "episodesNote": null,
@@ -172,7 +172,7 @@ export const titles = [
   {
     "year": "2023",
     "name": "Love Senior",
-    "titleEs": "Love Senior",
+    "titleEs": "Amor senior",
     "type": "serie",
     "episodes": 10,
     "episodesNote": null,
@@ -189,7 +189,7 @@ export const titles = [
   {
     "year": "2024",
     "name": "Blank The Series",
-    "titleEs": "Blank The Series",
+    "titleEs": "Blank: La serie",
     "type": "serie",
     "episodes": 6,
     "episodesNote": null,
@@ -325,7 +325,7 @@ export const titles = [
   {
     "year": "2024",
     "name": "The Loyal Pin",
-    "titleEs": "The Loyal Pin",
+    "titleEs": "El broche leal",
     "type": "serie",
     "episodes": 16,
     "episodesNote": null,
@@ -410,7 +410,7 @@ export const titles = [
   {
     "year": "2024",
     "name": "Apple My Love",
-    "titleEs": "Apple My Love",
+    "titleEs": "Apple, mi amor",
     "type": "serie",
     "episodes": 6,
     "episodesNote": null,
@@ -427,7 +427,7 @@ export const titles = [
   {
     "year": "2024",
     "name": "Pluto",
-    "titleEs": "Pluto",
+    "titleEs": "Plutón",
     "type": "serie",
     "episodes": 12,
     "episodesNote": null,
@@ -478,7 +478,7 @@ export const titles = [
   {
     "year": "2024",
     "name": "Mate",
-    "titleEs": "Mate",
+    "titleEs": "Compañera",
     "type": "serie",
     "episodes": 12,
     "episodesNote": null,
@@ -529,7 +529,7 @@ export const titles = [
   {
     "year": "2024",
     "name": "I Am Devil",
-    "titleEs": "I Am Devil",
+    "titleEs": "Soy el diablo",
     "type": "serie",
     "episodes": 7,
     "episodesNote": null,
@@ -631,7 +631,7 @@ export const titles = [
   {
     "year": "2025",
     "name": "Us",
-    "titleEs": "Us",
+    "titleEs": "Nosotras",
     "type": "serie",
     "episodes": 12,
     "episodesNote": null,
@@ -920,7 +920,7 @@ export const titles = [
   {
     "year": "2025",
     "name": "Losing Control",
-    "titleEs": "Losing Control",
+    "titleEs": "Perdiendo el control",
     "type": "serie",
     "episodes": 3,
     "episodesNote": null,
@@ -1022,7 +1022,7 @@ export const titles = [
   {
     "year": "2025",
     "name": "Denied Love",
-    "titleEs": "Denied Love",
+    "titleEs": "Amor negado",
     "type": "serie",
     "episodes": 10,
     "episodesNote": null,
@@ -1175,7 +1175,7 @@ export const titles = [
   {
     "year": "2025",
     "name": "Only You",
-    "titleEs": "Only You",
+    "titleEs": "Solo tú",
     "type": "serie",
     "episodes": 14,
     "episodesNote": null,
@@ -1209,7 +1209,7 @@ export const titles = [
   {
     "year": "2025",
     "name": "Harmony Secret",
-    "titleEs": "Harmony Secret",
+    "titleEs": "Secreto en armonía",
     "type": "serie",
     "episodes": 8,
     "episodesNote": null,
@@ -1243,7 +1243,7 @@ export const titles = [
   {
     "year": "2025",
     "name": "Somewhere Somehow",
-    "titleEs": "Somewhere Somehow",
+    "titleEs": "En algún lugar, de algún modo",
     "type": "serie",
     "episodes": 13,
     "episodesNote": null,
@@ -1260,7 +1260,7 @@ export const titles = [
   {
     "year": "2025",
     "name": "Roller Coaster",
-    "titleEs": "Roller Coaster",
+    "titleEs": "Montaña rusa",
     "type": "serie",
     "episodes": 8,
     "episodesNote": null,
@@ -1277,7 +1277,7 @@ export const titles = [
   {
     "year": "2025",
     "name": "Queendom",
-    "titleEs": "Queendom",
+    "titleEs": "Reino de reinas",
     "type": "serie",
     "episodes": 12,
     "episodesNote": null,
@@ -1328,7 +1328,7 @@ export const titles = [
   {
     "year": "2025",
     "name": "Poisonous Love",
-    "titleEs": "Poisonous Love",
+    "titleEs": "Amor venenoso",
     "type": "serie",
     "episodes": 10,
     "episodesNote": null,
@@ -1396,7 +1396,7 @@ export const titles = [
   {
     "year": "2025",
     "name": "Love Design",
-    "titleEs": "Love Design",
+    "titleEs": "Diseño de amor",
     "type": "serie",
     "episodes": 8,
     "episodesNote": null,
@@ -1413,7 +1413,7 @@ export const titles = [
   {
     "year": "2025",
     "name": "Player",
-    "titleEs": "Player",
+    "titleEs": "Jugadora",
     "type": "serie",
     "episodes": 12,
     "episodesNote": null,
@@ -1447,7 +1447,7 @@ export const titles = [
   {
     "year": "2025",
     "name": "Dangerous Queen",
-    "titleEs": "Dangerous Queen",
+    "titleEs": "Reina peligrosa",
     "type": "serie",
     "episodes": 8,
     "episodesNote": null,
@@ -1498,7 +1498,7 @@ export const titles = [
   {
     "year": "2025",
     "name": "Unlimited Love",
-    "titleEs": "Unlimited Love",
+    "titleEs": "Amor ilimitado",
     "type": "serie",
     "episodes": 10,
     "episodesNote": null,
@@ -1600,7 +1600,7 @@ export const titles = [
   {
     "year": "2025",
     "name": "Runaway",
-    "titleEs": "Runaway",
+    "titleEs": "Fugitiva",
     "type": "serie",
     "episodes": 8,
     "episodesNote": null,
@@ -1651,7 +1651,7 @@ export const titles = [
   {
     "year": "2025",
     "name": "Flat Girls",
-    "titleEs": "Flat Girls",
+    "titleEs": "Chicas del departamento",
     "type": "película",
     "episodes": 1,
     "episodesNote": null,
@@ -1667,8 +1667,8 @@ export const titles = [
   },
   {
     "year": "2026",
-    "name": "The Earth",
-    "titleEs": "The Earth",
+    "name": "4 Elements: The Earth",
+    "titleEs": "La Tierra: Los Cuatro Elementos",
     "type": "serie",
     "episodes": 8,
     "episodesNote": null,
@@ -1685,7 +1685,7 @@ export const titles = [
   {
     "year": "2026",
     "name": "Be My Angel",
-    "titleEs": "Be My Angel",
+    "titleEs": "Sé mi ángel",
     "type": "serie",
     "episodes": 8,
     "episodesNote": null,
@@ -1719,7 +1719,7 @@ export const titles = [
   {
     "year": "2026",
     "name": "Heart Code",
-    "titleEs": "Heart Code",
+    "titleEs": "Código del corazón",
     "type": "serie",
     "episodes": 7,
     "episodesNote": null,
@@ -1736,7 +1736,7 @@ export const titles = [
   {
     "year": "2026",
     "name": "Frozen Valentine",
-    "titleEs": "Frozen Valentine",
+    "titleEs": "San Valentín congelado",
     "type": "serie",
     "episodes": 10,
     "episodesNote": null,
@@ -1753,7 +1753,7 @@ export const titles = [
   {
     "year": "2026",
     "name": "Play Park",
-    "titleEs": "Play Park",
+    "titleEs": "Parque de juegos",
     "type": "serie",
     "episodes": 8,
     "episodesNote": null,
@@ -1787,7 +1787,7 @@ export const titles = [
   {
     "year": "2026",
     "name": "Shock Me Girls",
-    "titleEs": "Shock Me Girls",
+    "titleEs": "Sorpréndeme, chicas",
     "type": "serie",
     "episodes": 10,
     "episodesNote": null,
@@ -1820,7 +1820,7 @@ export const titles = [
   },
   {
     "year": "2026",
-    "name": "The Water",
+    "name": "4 Elements: The Water",
     "titleEs": "El Agua: Los Cuatro Elementos",
     "type": "serie",
     "episodes": 8,
@@ -1855,7 +1855,7 @@ export const titles = [
   {
     "year": "2026",
     "name": "Broken Of Love",
-    "titleEs": "Broken Of Love",
+    "titleEs": "Rota de amor",
     "type": "serie",
     "episodes": 8,
     "episodesNote": null,
@@ -1889,7 +1889,7 @@ export const titles = [
   {
     "year": "2026",
     "name": "Shades",
-    "titleEs": "Shades",
+    "titleEs": "Sombras",
     "type": "serie",
     "episodes": 6,
     "episodesNote": null,
@@ -1906,7 +1906,7 @@ export const titles = [
   {
     "year": "2026",
     "name": "Fulfill",
-    "titleEs": "Fulfill",
+    "titleEs": "Cumplir",
     "type": "serie",
     "episodes": 8,
     "episodesNote": null,
@@ -1956,7 +1956,7 @@ export const titles = [
   },
   {
     "year": "2026",
-    "name": "The Air",
+    "name": "4 Elements: The Air",
     "titleEs": "El Aire: Los Cuatro Elementos",
     "type": "serie",
     "episodes": 8,
@@ -1974,7 +1974,7 @@ export const titles = [
   {
     "year": "2026",
     "name": "10 Rules Before I Fell For You",
-    "titleEs": "10 Rules Before I Fell For You",
+    "titleEs": "10 reglas antes de enamorarme de ti",
     "type": "serie",
     "episodes": 6,
     "episodesNote": null,
@@ -1991,7 +1991,7 @@ export const titles = [
   {
     "year": "2026",
     "name": "Rental Love Lab",
-    "titleEs": "Rental Love Lab",
+    "titleEs": "Laboratorio de amor en renta",
     "type": "serie",
     "episodes": 4,
     "episodesNote": null,
@@ -2075,7 +2075,7 @@ export const titles = [
   },
   {
     "year": "2026",
-    "name": "The Fire",
+    "name": "4 Elements: The Fire",
     "titleEs": "El Fuego: Los Cuatro Elementos",
     "type": "serie",
     "episodes": 8,
@@ -2093,7 +2093,7 @@ export const titles = [
   {
     "year": "2026",
     "name": "Falling For My Hater",
-    "titleEs": "Falling for My Hater",
+    "titleEs": "Enamorándome de mi hater",
     "type": "miniserie",
     "episodes": 52,
     "episodesNote": null,
@@ -2110,7 +2110,7 @@ export const titles = [
   {
     "year": "2026",
     "name": "Moonshadow",
-    "titleEs": "Moonshadow",
+    "titleEs": "Sombra de luna",
     "type": "serie",
     "episodes": 10,
     "episodesNote": null,
@@ -2161,7 +2161,7 @@ export const titles = [
   {
     "year": "2026",
     "name": "Debut My Beat",
-    "titleEs": "Debut My Beat",
+    "titleEs": "Debuta mi ritmo",
     "type": "serie",
     "episodes": null,
     "episodesNote": "14/11/2026",
@@ -2212,7 +2212,7 @@ export const titles = [
   {
     "year": "2026",
     "name": "Resonance",
-    "titleEs": "Resonance",
+    "titleEs": "Resonancia",
     "type": "serie",
     "episodes": null,
     "episodesNote": "PRÓXIMAMENTE",
@@ -2246,7 +2246,7 @@ export const titles = [
   {
     "year": "2026",
     "name": "Yes Maybe No",
-    "titleEs": "Yes Maybe No",
+    "titleEs": "Sí, tal vez, no",
     "type": "serie",
     "episodes": null,
     "episodesNote": "PRÓXIMAMENTE",
@@ -2281,7 +2281,7 @@ export const titles = [
   {
     "year": "2026",
     "name": "Juliet & Juliet",
-    "titleEs": "Juliet & Juliet",
+    "titleEs": "Julieta y Julieta",
     "type": "serie",
     "episodes": 8,
     "episodesNote": null,
@@ -2333,7 +2333,7 @@ export const titles = [
   {
     "year": "2026",
     "name": "Buy My Boss",
-    "titleEs": "Buy My Boss",
+    "titleEs": "Compra a mi jefa",
     "type": "serie",
     "episodes": 8,
     "episodesNote": null,
@@ -2385,7 +2385,7 @@ export const titles = [
   {
     "year": "2026",
     "name": "How Do We Relationship?",
-    "titleEs": "How Do We Relationship?",
+    "titleEs": "¿Cómo es nuestra relación?",
     "type": "serie",
     "episodes": null,
     "episodesNote": null,
@@ -2437,7 +2437,7 @@ export const titles = [
   {
     "year": "2026",
     "name": "By Your Side",
-    "titleEs": "By Your Side",
+    "titleEs": "A tu lado",
     "type": "serie",
     "episodes": null,
     "episodesNote": "Sin fecha confirmada",
@@ -2505,7 +2505,7 @@ export const titles = [
   {
     "year": "2026",
     "name": "My Boss I Love You",
-    "titleEs": "My Boss I Love You",
+    "titleEs": "Mi jefa, te amo",
     "type": "serie",
     "episodes": 8,
     "episodesNote": null,
@@ -2627,7 +2627,7 @@ export const titles = [
   {
     "year": "2026",
     "name": "Lunar Secret",
-    "titleEs": "Lunar Secret",
+    "titleEs": "Secreto lunar",
     "type": "serie",
     "episodes": null,
     "episodesNote": "Sin fecha confirmada",
@@ -2662,7 +2662,7 @@ export const titles = [
   {
     "year": "2026",
     "name": "PLS Love",
-    "titleEs": "PLS Love",
+    "titleEs": "Por favor, amor",
     "type": "serie",
     "episodes": 8,
     "episodesNote": null,
