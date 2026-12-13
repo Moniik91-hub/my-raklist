@@ -25,16 +25,17 @@ function App() {
   const [notes, setNotes] = useState(() => JSON.parse(localStorage.getItem('notes') || '{}'))
   const [ratings, setRatings] = useState(() => JSON.parse(localStorage.getItem('ratings') || '{}'))
   const [favs,setFavs]=useState(()=>JSON.parse(localStorage.getItem('favs')||'[]'))
-useEffect(()=>{ if(user&&Object.keys(watched).length) supabase.from('profiles').update({progress:{watched,status,ratings,notes,favs}}).eq('id',user.id).then(({error})=>{if(error)alert(error.message)}) },[watched,status,ratings,notes,favs,user])    
+  const [want,setWant]=useState(()=>JSON.parse(localStorage.getItem('want')||'[]'))
+useEffect(()=>{ if(user&&Object.keys(watched).length) supabase.from('profiles').update({progress:{watched,status,ratings,notes,favs,want}}).eq('id',user.id).then(({error})=>{if(error)alert(error.message)}) },[watched,status,ratings,notes,favs,want,user])    
   const filtered = useMemo(() => {
   const list = titles.filter(t =>
-(t.name+' '+(t.titleEs||'')+' '+(t.pairing||'')).toLowerCase().includes(search.toLowerCase()) && (type==='todos'||t.type===type||(status[`${t.name}-${t.year}`]||'Pendiente')===type||(type==='En emisión'&&t.airing)||(type==='Favoritas'&&favs.includes(`${t.name}-${t.year}`))||(type==='Próximamente'&&(!t.poster||t.poster==='/proximamente.png'||['2027','Sin fecha','Cancelada'].includes(t.year)))) && (year==='todos'||t.year===year)    )
+(t.name+' '+(t.titleEs||'')+' '+(t.pairing||'')).toLowerCase().includes(search.toLowerCase()) && (type==='todos'||t.type===type||(status[`${t.name}-${t.year}`]||'Pendiente')===type||(type==='En emisión'&&t.airing)||(type==='Favoritas'&&favs.includes(`${t.name}-${t.year}`))||(type==='Quiero ver'&&want.includes(`${t.name}-${t.year}`))||(type==='Próximamente'&&(!t.poster||t.poster==='/proximamente.png'||['2027','Sin fecha','Cancelada'].includes(t.year)))) && (year==='todos'||t.year===year)    )
     if (sort==='az') return [...list].sort((a,b)=>a.name.localeCompare(b.name))
     if (sort==='za') return [...list].sort((a,b)=>b.name.localeCompare(a.name))
     if (sort==='fecha') return [...list].sort((a,b)=>(b.premiereDate||'').localeCompare(a.premiereDate||''))
     if (sort==='fecha-vieja') return [...list].sort((a,b)=>(a.premiereDate||'9999').localeCompare(b.premiereDate||'9999'))
     return list
-  }, [search,type,year,status,sort,favs])
+  }, [search,type,year,status,sort,favs,want])
 
   function toggleEpisode(title, episode) {
     const key = `${title.name}-${title.year}-${episode}`
@@ -87,7 +88,7 @@ useEffect(()=>{ if(user&&Object.keys(watched).length) supabase.from('profiles').
     return `${seen}/${title.episodes} vistos`
   }
 
-useEffect(() => { supabase.auth.getUser().then(async ({data}) => { setUser(data.user); if(data.user){ const {data:p}=await supabase.from('profiles').select('*').eq('id',data.user.id).single(); if(p){setUsername(p.username||''); setAvatar(p.avatar_url||''); if(p.progress&&Object.keys(p.progress).length){setWatched(p.progress.watched||{});setStatus(p.progress.status||{});setRatings(p.progress.ratings||{});setNotes(p.progress.notes||{});setFavs(p.progress.favs||[])}}} }) }, [])  
+useEffect(() => { supabase.auth.getUser().then(async ({data}) => { setUser(data.user); if(data.user){ const {data:p}=await supabase.from('profiles').select('*').eq('id',data.user.id).single(); if(p){setUsername(p.username||''); setAvatar(p.avatar_url||''); if(p.progress&&Object.keys(p.progress).length){setWatched(p.progress.watched||{});setStatus(p.progress.status||{});setRatings(p.progress.ratings||{});setNotes(p.progress.notes||{});setFavs(p.progress.favs||[]);setWant(p.progress.want||[])}}} }) }, [])  
   async function signUp() {
     const { data, error } = await supabase.auth.signUp({ email, password })
     if (error) return alert(error.message)
@@ -126,7 +127,7 @@ useEffect(() => { supabase.auth.getUser().then(async ({data}) => { setUser(data.
           const key = `${title.name}-${title.year}`
           return (
             <article className="card" key={key} onClick={() => setSelected(title)}>
-<button className={status[key]==='Vista'?'check seen':'check'} onClick={e=>{e.stopPropagation(); saveStatus(title,status[key]==='Vista'?'Pendiente':'Vista')}}>✓</button><button className={favs.includes(key)?'heart fav':'heart'} onClick={e=>{e.stopPropagation();const n=favs.includes(key)?favs.filter(k=>k!==key):[...favs,key];setFavs(n);localStorage.setItem('favs',JSON.stringify(n))}}>♥</button><div className="poster">{title.poster ? <img src={title.poster} alt={title.name} /> : title.name.slice(0,2).toUpperCase()}</div><h2>{title.name}</h2>{title.airing && <p className="airing-badge">En emisión · capítulo nuevo: {title.airingDay}</p>}              <p>{title.episodes ? `${title.episodes} episodios` : title.episodesNote || 'Episodios por confirmar'}</p><p>{progress(title)}</p><p>{status[key] || 'Pendiente'}</p>
+<button className={status[key]==='Vista'?'check seen':'check'} onClick={e=>{e.stopPropagation(); saveStatus(title,status[key]==='Vista'?'Pendiente':'Vista')}}>✓</button><button className={favs.includes(key)?'heart fav':'heart'} onClick={e=>{e.stopPropagation();const n=favs.includes(key)?favs.filter(k=>k!==key):[...favs,key];setFavs(n);localStorage.setItem('favs',JSON.stringify(n))}}>♥</button><button className={want.includes(key)?'want marked':'want'} onClick={e=>{e.stopPropagation();const n=want.includes(key)?want.filter(k=>k!==key):[...want,key];setWant(n);localStorage.setItem('want',JSON.stringify(n))}}>🔖</button><div className="poster">{title.poster ? <img src={title.poster} alt={title.name} /> : title.name.slice(0,2).toUpperCase()}</div><h2>{title.name}</h2>{title.airing && <p className="airing-badge">En emisión · capítulo nuevo: {title.airingDay}</p>}              <p>{title.episodes ? `${title.episodes} episodios` : title.episodesNote || 'Episodios por confirmar'}</p><p>{progress(title)}</p><p>{status[key] || 'Pendiente'}</p>
               <div>
                 {[1,2,3,4,5].map(star => (
                   <button key={star} onClick={e => {e.stopPropagation(); rate(title, star)}}>
