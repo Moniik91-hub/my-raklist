@@ -2806,7 +2806,7 @@ export const titles = [
     "watchSource": "https://en.asiangl.com/dangerous-queen/",
     "synopsis": null,
     "pairing": "Tangkwa & Nur (TKNur)",
-    "premiereDate": null,
+    "premiereDate": "2026-12-27",
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
