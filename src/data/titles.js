@@ -2801,7 +2801,7 @@ export const titles = [
     "titleEs": "Reina peligrosa: especial",
     "type": "serie",
     "episodes": null,
-    "episodesNote": "Sin fecha confirmada",
+    "episodesNote": null,
     "watchOn": "Por confirmar",
     "watchSource": "https://en.asiangl.com/dangerous-queen/",
     "synopsis": null,
