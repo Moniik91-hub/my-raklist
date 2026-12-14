@@ -3298,7 +3298,7 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://images.gl-central.com/posters/Love's%20Echoes.png",
+    "poster": "https://pinkloresgl.com/wp-content/uploads/2026/10/Love-Echoes-823x1024.jpg",
     "ship": null
   },
   {
@@ -3316,7 +3316,7 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://nomundinhodogl.com/wp-content/uploads/2026/11/Gmm-tv-series.webp",
+    "poster": "https://mikothai.com/wp-content/uploads/2026/11/MiKO-official-20261111-story8-image15-768x432.jpg",
     "ship": "JanJingJing"
   },
   {
