@@ -3750,5 +3750,17 @@ export const titles = [
     "airingTimeTH": null,
     "poster": "https://i.mydramalist.com/81K72d_4c.jpg?v=1",
     "ship": null
-  }
+  },
+  {
+   "year":"2024",
+   "name":"Love Senior Special",
+   "titleEs":"Love Senior Especial",
+   "type":"serie",
+   "episodes":5,
+   "watchOn":"WeTV",
+   "synopsis":"Manaow y Gyoza ya salieron de la universidad y enfrentan la vida adulta y el trabajo.",
+   "pairing":"Anda Anunta / Lookkaew Kamollak",
+   "ship":"AndaLookkaew",
+   "poster":"https://khflix.com/wp-content/uploads/2024/12/Love-Senior-Special-Episode-Uncut-Ver.-Khflix.jpg",
+   "premiereDate":"2024-11-30"}
 ]
