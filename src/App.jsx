@@ -17,6 +17,7 @@ function App() {
   const [username, setUsername] = useState('')
   const [search, setSearch] = useState('')
   const [pair,setPair]=useState('todas')
+  const [section,setSection]=useState('tailandes')
 const [type,setType]=useState([])
   const [year, setYear] = useState('todos')
   const [sort, setSort] = useState('relevancia')
@@ -30,13 +31,13 @@ const [type,setType]=useState([])
 useEffect(()=>{ if(user&&!new URLSearchParams(location.search).get('user')&&Object.keys(watched).length) supabase.from('profiles').update({progress:{watched,status,ratings,notes,favs,want}}).eq('id',user.id).then(({error})=>{if(error)alert(error.message)}) },[watched,status,ratings,notes,favs,want,user])    
   const filtered = useMemo(() => {
   const list = titles.filter(t =>
-(t.name+' '+(t.titleEs||'')+' '+(t.pairing||'')+' '+(t.ship||'')).toLowerCase().includes(search.toLowerCase()) && type.every(c=>t.type===c||(status[`${t.name}-${t.year}`]||'Pendiente')===c||(c==='En emisión'&&t.airing)||(c==='Favoritas'&&favs.includes(`${t.name}-${t.year}`))||(c==='Quiero ver'&&want.includes(`${t.name}-${t.year}`))||(c==='Próximamente'&&(!t.poster||t.poster==='/proximamente.png'||['2027','Sin fecha','Cancelada'].includes(t.year)))) && (year==='todos'||t.year===year)    && (pair==='todas'||t.ship===pair))
+(t.name+' '+(t.titleEs||'')+' '+(t.pairing||'')+' '+(t.ship||'')).toLowerCase().includes(search.toLowerCase()) && type.every(c=>t.type===c||(status[`${t.name}-${t.year}`]||'Pendiente')===c||(c==='En emisión'&&t.airing)||(c==='Favoritas'&&favs.includes(`${t.name}-${t.year}`))||(c==='Quiero ver'&&want.includes(`${t.name}-${t.year}`))||(c==='Próximamente'&&(!t.poster||t.poster==='/proximamente.png'||['2027','Sin fecha','Cancelada'].includes(t.year)))) && (section==='tailandes'?(t.country||'Tailandia')==='Tailandia':(t.country||'Tailandia')!=='Tailandia')&& (year==='todos'||t.year===year)    && (pair==='todas'||t.ship===pair))
     if (sort==='az') return [...list].sort((a,b)=>a.name.localeCompare(b.name))
     if (sort==='za') return [...list].sort((a,b)=>b.name.localeCompare(a.name))
     if (sort==='fecha') return [...list].sort((a,b)=>(b.premiereDate||'').localeCompare(a.premiereDate||''))
     if (sort==='fecha-vieja') return [...list].sort((a,b)=>(a.premiereDate||'9999').localeCompare(b.premiereDate||'9999'))
     return list
-  }, [search,type,year,status,sort,favs,want,pair])
+  }, [search,type,year,status,sort,favs,want,pair,section])
 
   function toggleEpisode(title, episode) {
     const key = `${title.name}-${title.year}-${episode}`
@@ -118,7 +119,7 @@ useEffect(async () => { supabase.auth.getUser().then(async ({data}) => { setUser
 <button onClick={async()=>{await supabase.auth.signOut();setUser(null)}}>Salir</button></div>}</section>}
             {new URLSearchParams(location.search).get('user')&&<h2 className="perfil-de">Perfil de: {new URLSearchParams(location.search).get('user')}</h2>} {titles.filter(t=>t.airing&&t.airingDay===['domingo','lunes','martes','miércoles','jueves','viernes','sábado'][new Date().getDay()]).length>0&&<p className="aviso-cap">📺 En emisión hoy: {titles.filter(t=>t.airing&&t.airingDay===['domingo','lunes','martes','miércoles','jueves','viernes','sábado'][new Date().getDay()]).map(t=>t.name).join(', ')}</p>}<section className="estrenos"><h2>Próximos estrenos</h2>{titles.filter(t=>t.premiereDate&&t.premiereDate>='2026-12-13').sort((a,b)=>a.premiereDate.localeCompare(b.premiereDate)).slice(0,10).map(t=><p key={t.name}>{t.premiereDate} · {t.name}</p>)}</section><section className="summary"><div className="ring" style={{'--p': Math.round(Object.values(watched).filter(Boolean).length / Math.max(1,titles.reduce((a,t)=>a+(t.episodes||0),0)) * 100)}}><span>{Math.round(Object.values(watched).filter(Boolean).length / Math.max(1,titles.reduce((a,t)=>a+(t.episodes||0),0)) * 100)}%</span></div><div><h2>Mi colección GL</h2><p>{Object.values(status).filter(v=>v==='Vista').length} de {titles.length} series terminadas</p><p>✦ Tu colección de GL, en un solo lugar.</p><button className="share" onClick={()=>{navigator.clipboard.writeText(location.origin+'/?user='+encodeURIComponent(username));alert('Link copiado 💜')}}>Compartir mi progreso</button></div></section>
       <input placeholder="Buscar GL..." value={search} onChange={e => setSearch(e.target.value)} />
-      <div className="chips">{['Todas','En emisión','Viendo','Pendiente','Vista','Próximamente','Favoritas','Quiero ver','serie','película'].map(c=><button key={c} className={type.includes(c)?'active':''} onClick={()=>setType(c==='Todas'?[]:type.includes(c)?type.filter(x=>x!==c):[...type,c])}>{c==='serie'?'Series':c==='película'?'Películas':c}</button>)}</div>
+      <div className="tabs"><button className={section==='tailandes'?'active':''} onClick={()=>setSection('tailandes')}>GL Tailandés</button><button className={section==='asiatico'?'active':''} onClick={()=>setSection('asiatico')}>GL Asiático</button></div><div className="chips">{['Todas','En emisión','Viendo','Pendiente','Vista','Próximamente','Favoritas','Quiero ver','serie','película'].map(c=><button key={c} className={type.includes(c)?'active':''} onClick={()=>setType(c==='Todas'?[]:type.includes(c)?type.filter(x=>x!==c):[...type,c])}>{c==='serie'?'Series':c==='película'?'Películas':c}</button>)}</div>
       <div className="filters">
         <select value={type} onChange={e=>setType(e.target.value)}><option value="todos">Series y películas</option><option value="serie">Series</option><option value="película">Películas</option><option value="miniserie">Miniseries</option></select>
 <select value={pair} onChange={e=>setPair(e.target.value)}><option value="todas">Todas las parejas</option>{[...new Set(titles.map(t=>t.ship).filter(Boolean))].sort().map(p=><option key={p} value={p}>{p}</option>)}</select>

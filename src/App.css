@@ -162,3 +162,4 @@ body{overflow-x:hidden}
 .filters{display:flex;flex-wrap:wrap;gap:8px}
 .filters select{flex:1;min-width:140px}
 .chips button.active{background:#d4af37;color:#1a0b2e}
+.tabs{display:flex;gap:8px;margin:12px 0}.tabs button{flex:1}.tabs button.active{background:#d4af37;color:#1a0b2e}
