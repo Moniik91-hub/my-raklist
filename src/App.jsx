@@ -30,7 +30,7 @@ function App() {
 useEffect(()=>{ if(user&&!new URLSearchParams(location.search).get('user')&&Object.keys(watched).length) supabase.from('profiles').update({progress:{watched,status,ratings,notes,favs,want}}).eq('id',user.id).then(({error})=>{if(error)alert(error.message)}) },[watched,status,ratings,notes,favs,want,user])    
   const filtered = useMemo(() => {
   const list = titles.filter(t =>
-(t.name+' '+(t.titleEs||'')+' '+(t.pairing||'')).toLowerCase().includes(search.toLowerCase()) && (type==='todos'||t.type===type||(status[`${t.name}-${t.year}`]||'Pendiente')===type||(type==='En emisión'&&t.airing)||(type==='Favoritas'&&favs.includes(`${t.name}-${t.year}`))||(type==='Quiero ver'&&want.includes(`${t.name}-${t.year}`))||(type==='Próximamente'&&(!t.poster||t.poster==='/proximamente.png'||['2027','Sin fecha','Cancelada'].includes(t.year)))) && (year==='todos'||t.year===year)    && (pair==='todas'||t.pairing===pair))
+(t.name+' '+(t.titleEs||'')+' '+(t.pairing||'')+' '+(t.ship||'')).toLowerCase().includes(search.toLowerCase()) && (type==='todos'||t.type===type||(status[`${t.name}-${t.year}`]||'Pendiente')===type||(type==='En emisión'&&t.airing)||(type==='Favoritas'&&favs.includes(`${t.name}-${t.year}`))||(type==='Quiero ver'&&want.includes(`${t.name}-${t.year}`))||(type==='Próximamente'&&(!t.poster||t.poster==='/proximamente.png'||['2027','Sin fecha','Cancelada'].includes(t.year)))) && (year==='todos'||t.year===year)    && (pair==='todas'||t.ship===pair))
     if (sort==='az') return [...list].sort((a,b)=>a.name.localeCompare(b.name))
     if (sort==='za') return [...list].sort((a,b)=>b.name.localeCompare(a.name))
     if (sort==='fecha') return [...list].sort((a,b)=>(b.premiereDate||'').localeCompare(a.premiereDate||''))
@@ -121,7 +121,7 @@ useEffect(async () => { supabase.auth.getUser().then(async ({data}) => { setUser
       <div className="chips">{['Todas','En emisión','Viendo','Pendiente','Vista','Próximamente','Favoritas','Quiero ver','serie','película'].map(c=><button key={c} onClick={()=>setType(c==='Todas'?'todos':c)}>{c==='serie'?'Series':c==='película'?'Películas':c}</button>)}</div>
       <div className="filters">
         <select value={type} onChange={e=>setType(e.target.value)}><option value="todos">Series y películas</option><option value="serie">Series</option><option value="película">Películas</option><option value="miniserie">Miniseries</option></select>
-<select value={pair} onChange={e=>setPair(e.target.value)}><option value="todas">Todas las parejas</option>{[...new Set(titles.map(t=>t.pairing).filter(Boolean))].sort().map(p=><option key={p} value={p}>{p}</option>)}</select>
+<select value={pair} onChange={e=>setPair(e.target.value)}><option value="todas">Todas las parejas</option>{[...new Set(titles.map(t=>t.ship).filter(Boolean))].sort().map(p=><option key={p} value={p}>{p}</option>)}</select>
 <select value={sort} onChange={e=>setSort(e.target.value)}><option value="relevancia">Relevancia</option><option value="az">A-Z</option><option value="za">Z-A</option><option value="fecha">Fecha de emisión: recientes</option><option value="fecha-vieja">Fecha de emisión: antiguas</option></select>      </div>
       <p>{filtered.length} títulos</p>
             <section className="grid">
