@@ -159,3 +159,5 @@ textarea{min-height:90px;padding:12px;border-radius:12px}
 @media(max-width:700px){.app{max-width:100%;padding:12px;box-sizing:border-box}.header h1{font-size:42px}.summary{flex-direction:column;text-align:center}}
 @media(max-width:700px){.panel{width:92vw;max-width:92vw;left:4vw;box-sizing:border-box}}
 body{overflow-x:hidden}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.filters select{flex:1;min-width:140px}
