@@ -18,6 +18,7 @@ function App() {
   const [search, setSearch] = useState('')
   const [pair,setPair]=useState('todas')
   const [section,setSection]=useState('tailandes')
+  const [country,setCountry]=useState('todos')
 const [type,setType]=useState([])
   const [year, setYear] = useState('todos')
   const [sort, setSort] = useState('relevancia')
@@ -31,13 +32,13 @@ const [type,setType]=useState([])
 useEffect(()=>{ if(user&&!new URLSearchParams(location.search).get('user')&&Object.keys(watched).length) supabase.from('profiles').update({progress:{watched,status,ratings,notes,favs,want}}).eq('id',user.id).then(({error})=>{if(error)alert(error.message)}) },[watched,status,ratings,notes,favs,want,user])    
   const filtered = useMemo(() => {
   const list = titles.filter(t =>
-(t.name+' '+(t.titleEs||'')+' '+(t.pairing||'')+' '+(t.ship||'')).toLowerCase().includes(search.toLowerCase()) && type.every(c=>t.type===c||(status[`${t.name}-${t.year}`]||'Pendiente')===c||(c==='En emisión'&&t.airing)||(c==='Favoritas'&&favs.includes(`${t.name}-${t.year}`))||(c==='Quiero ver'&&want.includes(`${t.name}-${t.year}`))||(c==='Próximamente'&&(!t.poster||t.poster==='/proximamente.png'||['2027','Sin fecha','Cancelada'].includes(t.year)))) && (section==='tailandes'?(t.country||'Tailandia')==='Tailandia':(t.country||'Tailandia')!=='Tailandia')&& (year==='todos'||t.year===year)    && (pair==='todas'||t.ship===pair))
+(t.name+' '+(t.titleEs||'')+' '+(t.pairing||'')+' '+(t.ship||'')).toLowerCase().includes(search.toLowerCase()) && type.every(c=>t.type===c||(status[`${t.name}-${t.year}`]||'Pendiente')===c||(c==='En emisión'&&t.airing)||(c==='Favoritas'&&favs.includes(`${t.name}-${t.year}`))||(c==='Quiero ver'&&want.includes(`${t.name}-${t.year}`))||(c==='Próximamente'&&(!t.poster||t.poster==='/proximamente.png'||['2027','Sin fecha','Cancelada'].includes(t.year)))) && (section==='tailandes'?(t.country||'Tailandia')==='Tailandia':(t.country||'Tailandia')!=='Tailandia')&& (country==='todos'||t.country===country)&& (year==='todos'||t.year===year)    && (pair==='todas'||t.ship===pair))
     if (sort==='az') return [...list].sort((a,b)=>a.name.localeCompare(b.name))
     if (sort==='za') return [...list].sort((a,b)=>b.name.localeCompare(a.name))
     if (sort==='fecha') return [...list].sort((a,b)=>(b.premiereDate||'').localeCompare(a.premiereDate||''))
     if (sort==='fecha-vieja') return [...list].sort((a,b)=>(a.premiereDate||'9999').localeCompare(b.premiereDate||'9999'))
     return list
-  }, [search,type,year,status,sort,favs,want,pair,section])
+  }, [search,type,year,status,sort,favs,want,pair,section,country])
 
   function toggleEpisode(title, episode) {
     const key = `${title.name}-${title.year}-${episode}`
@@ -124,6 +125,7 @@ useEffect(async () => { supabase.auth.getUser().then(async ({data}) => { setUser
         <select value={type} onChange={e=>setType(e.target.value)}><option value="todos">Series y películas</option><option value="serie">Series</option><option value="película">Películas</option><option value="miniserie">Miniseries</option></select>
 <select value={pair} onChange={e=>setPair(e.target.value)}><option value="todas">Todas las parejas</option>{[...new Set(titles.map(t=>t.ship).filter(Boolean))].sort().map(p=><option key={p} value={p}>{p}</option>)}</select>
 <select value={sort} onChange={e=>setSort(e.target.value)}><option value="relevancia">Relevancia</option><option value="az">A-Z</option><option value="za">Z-A</option><option value="fecha">Fecha de emisión: recientes</option><option value="fecha-vieja">Fecha de emisión: antiguas</option></select>      </div>
+{section==='asiatico'&&<select value={country} onChange={e=>setCountry(e.target.value)}><option value="todos">Todos los países</option>{[...new Set(titles.map(t=>t.country).filter(c=>c&&c!=='Tailandia'))].sort().map(c=><option key={c} value={c}>{c}</option>)}</select>}
       <p>{filtered.length} títulos</p>
             <section className="grid">
         {filtered.map(title => {
