@@ -150,6 +150,7 @@ useEffect(async () => { supabase.auth.getUser().then(async ({data}) => { setUser
             <p>{selected.episodes ? `${selected.episodes} episodios` : selected.episodesNote || 'Episodios por confirmar'}</p>
             <p><strong>Dónde ver:</strong> {selected.watchOn || 'Por confirmar'}</p>
             {selected.pairing && <p><strong>Pareja:</strong> {selected.pairing}</p>}
+            {selected.ship && <p><strong>Ship:</strong> {selected.ship}</p>}
             {selected.premiereDate && <p><strong>Estreno:</strong> {selected.premiereDate}</p>}{selected.airing && <><p className="airing"><strong>En emisión</strong> — capítulo nuevo cada {selected.airingDay}, {selected.airingTimeTH} (hora de Tailandia)</p>{selected.airedEpisodes && <p>{airedNow(selected)} episodios emitidos hasta ahora de {selected.episodes} anunciados.</p>}</>}
             {selected.synopsis && <p>{selected.synopsis}</p>}
             {selected.episodes && <div className="episodes detail-episodes">{Array.from({length:selected.episodes},(_,i)=>i+1).map(ep=><button key={ep} className={watched[`${selected.name}-${selected.year}-${ep}`]?'seen':''} onClick={() => toggleEpisode(selected,ep)}>{ep}</button>)}</div>}

@@ -14,7 +14,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://s359.kapook.com/rq/600/auto/50/pagebuilder/f6a588b5-1d09-48bb-be86-f54b9d34e275.jpg"
+    "poster": "https://s359.kapook.com/rq/600/auto/50/pagebuilder/f6a588b5-1d09-48bb-be86-f54b9d34e275.jpg",
+    "ship": null
   },
   {
     "year": "2012",
@@ -31,7 +32,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/original//e51qvFQu71rkT2taOBmpkMO4t5M.jpg"
+    "poster": "https://image.tmdb.org/t/p/original//e51qvFQu71rkT2taOBmpkMO4t5M.jpg",
+    "ship": null
   },
   {
     "year": "2015",
@@ -48,7 +50,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://img.betaseries.com/d4hsFiK68CMelzSjusNEOKGvyKY=/600x900/smart/https%3A%2F%2Fpictures.betaseries.com%2Ffilms%2Faffiches%2Foriginal%2F35665.jpg"
+    "poster": "https://img.betaseries.com/d4hsFiK68CMelzSjusNEOKGvyKY=/600x900/smart/https%3A%2F%2Fpictures.betaseries.com%2Ffilms%2Faffiches%2Foriginal%2F35665.jpg",
+    "ship": null
   },
   {
     "year": "2022",
@@ -65,7 +68,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w780/zboOhb6u9EPWniE3sriCD5vEJCZ.jpg"
+    "poster": "https://image.tmdb.org/t/p/w780/zboOhb6u9EPWniE3sriCD5vEJCZ.jpg",
+    "ship": "MilkLove"
   },
   {
     "year": "2022",
@@ -82,7 +86,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w440_and_h660_face/vffRhiLdF5kQQLE0CQm4oQ5nIoX.jpg"
+    "poster": "https://image.tmdb.org/t/p/w440_and_h660_face/vffRhiLdF5kQQLE0CQm4oQ5nIoX.jpg",
+    "ship": null
   },
   {
     "year": "2022",
@@ -99,7 +104,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKYuzVBWDqVGH-YeSVgodJa_BIgHiusJAqAlQZNa2Og-YCi0fPb_bZo9cIq2hqP8613Z8RYSSby8QDmj-t_P-KeIIeM8cdw46YhY7nyxi8jHqd20POp-oCcKJSKW0wj0_PiDivppRPuE0yhopJxOJ5XfjbAxnhGSCXfX57YsY5i_v8LTFzfqE02w_SUQ/w640/image%20(19)%20(2).png"
+    "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKYuzVBWDqVGH-YeSVgodJa_BIgHiusJAqAlQZNa2Og-YCi0fPb_bZo9cIq2hqP8613Z8RYSSby8QDmj-t_P-KeIIeM8cdw46YhY7nyxi8jHqd20POp-oCcKJSKW0wj0_PiDivppRPuE0yhopJxOJ5XfjbAxnhGSCXfX57YsY5i_v8LTFzfqE02w_SUQ/w640/image%20(19)%20(2).png",
+    "ship": "FreenBecky"
   },
   {
     "year": "2022",
@@ -111,12 +117,13 @@ export const titles = [
     "watchOn": "Por confirmar",
     "watchSource": "Sin fuente oficial confiable",
     "synopsis": "Película antológica que sigue a cuatro parejas de chicas en distintas etapas del proceso de hacer queso, desde la granja hasta la panadería. Cada historia explora una forma distinta de amar.",
-    "pairing": null,
+    "pairing": "Namneung / Noey",
     "premiereDate": "2022-11-24",
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/w1gKN_3f.jpg"
+    "poster": "https://i.mydramalist.com/w1gKN_3f.jpg",
+    "ship": "NamneungNoey"
   },
   {
     "year": "2023",
@@ -133,7 +140,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/eY075E_4c.jpg"
+    "poster": "https://i.mydramalist.com/eY075E_4c.jpg",
+    "ship": "Englot"
   },
   {
     "year": "2023",
@@ -150,7 +158,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://media.fstatic.com/qjj1CZpX9nq4lrvJZ-AFeYbZcVc=/322x478/smart/filters:format(webp)/media/movies/covers/2023/04/FtmOP_uaMAAaF67.jpg"
+    "poster": "https://media.fstatic.com/qjj1CZpX9nq4lrvJZ-AFeYbZcVc=/322x478/smart/filters:format(webp)/media/movies/covers/2023/04/FtmOP_uaMAAaF67.jpg",
+    "ship": null
   },
   {
     "year": "2023",
@@ -167,7 +176,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.postimg.cc/KvyqxNN5/IMG-2580.jpg"
+    "poster": "https://i.postimg.cc/KvyqxNN5/IMG-2580.jpg",
+    "ship": "BmineNear"
   },
   {
     "year": "2023",
@@ -184,7 +194,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://dramalatam.com/wp-content/uploads/2024/12/love-senior-scaled.jpg"
+    "poster": "https://dramalatam.com/wp-content/uploads/2024/12/love-senior-scaled.jpg",
+    "ship": "AndaLookkaew"
   },
   {
     "year": "2024",
@@ -201,7 +212,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w500//5Re1COvuAr8dodN4ovmWsurufRh.jpg"
+    "poster": "https://image.tmdb.org/t/p/w500//5Re1COvuAr8dodN4ovmWsurufRh.jpg",
+    "ship": "FayeYoko"
   },
   {
     "year": "2024",
@@ -218,7 +230,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://media.fstatic.com/BqzBO_kpv-UFjWHbhWvoIHnnBf0=/350x525/smart/filters:format(webp)/media/movies/covers/2024/02/GHZykIRWkAAZGYY.jfif"
+    "poster": "https://media.fstatic.com/BqzBO_kpv-UFjWHbhWvoIHnnBf0=/350x525/smart/filters:format(webp)/media/movies/covers/2024/02/GHZykIRWkAAZGYY.jfif",
+    "ship": "MilkLove"
   },
   {
     "year": "2024",
@@ -235,7 +248,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.postimg.cc/wvB6syyv/434161359-17882889465033768-4919487369971622953-n.jpg"
+    "poster": "https://i.postimg.cc/wvB6syyv/434161359-17882889465033768-4919487369971622953-n.jpg",
+    "ship": "FayMay"
   },
   {
     "year": "2024",
@@ -252,7 +266,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w500//5Re1COvuAr8dodN4ovmWsurufRh.jpg"
+    "poster": "https://image.tmdb.org/t/p/w500//5Re1COvuAr8dodN4ovmWsurufRh.jpg",
+    "ship": "FayeYoko"
   },
   {
     "year": "2024",
@@ -269,7 +284,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/pd3eyE_4f.jpg"
+    "poster": "https://i.mydramalist.com/pd3eyE_4f.jpg",
+    "ship": null
   },
   {
     "year": "2024",
@@ -286,7 +302,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/original/8db6DajvLh4lCfF0AvkntJ4iboN.jpg"
+    "poster": "https://image.tmdb.org/t/p/original/8db6DajvLh4lCfF0AvkntJ4iboN.jpg",
+    "ship": "Englot"
   },
   {
     "year": "2024",
@@ -303,7 +320,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w780/6zumln6hEt6oewgYnfp5l55zKm.jpg"
+    "poster": "https://image.tmdb.org/t/p/w780/6zumln6hEt6oewgYnfp5l55zKm.jpg",
+    "ship": "MeenaAoom"
   },
   {
     "year": "2024",
@@ -320,7 +338,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://spameri.cz/upload/ue2F5p0BeaCtFRXUh1HT.webp"
+    "poster": "https://spameri.cz/upload/ue2F5p0BeaCtFRXUh1HT.webp",
+    "ship": "LingOrm"
   },
   {
     "year": "2024",
@@ -337,7 +356,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w500/pXe2KRn8u18wdP4RLd29denSS0n.jpg"
+    "poster": "https://image.tmdb.org/t/p/w500/pXe2KRn8u18wdP4RLd29denSS0n.jpg",
+    "ship": "FreenBecky"
   },
   {
     "year": "2024",
@@ -354,7 +374,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/original/tiQLtHm16ciVu0rl1EJGOcbZuOd.jpg"
+    "poster": "https://image.tmdb.org/t/p/original/tiQLtHm16ciVu0rl1EJGOcbZuOd.jpg",
+    "ship": null
   },
   {
     "year": "2024",
@@ -371,7 +392,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/3oRZ1j_4c.jpg?v=1"
+    "poster": "https://i.mydramalist.com/3oRZ1j_4c.jpg?v=1",
+    "ship": "LMSY"
   },
   {
     "year": "2024",
@@ -388,7 +410,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://media.themoviedb.org/t/p/w440_and_h660_face/fMIapgrFlDiztloEsMtoZXbxd6s.jpg"
+    "poster": "https://media.themoviedb.org/t/p/w440_and_h660_face/fMIapgrFlDiztloEsMtoZXbxd6s.jpg",
+    "ship": "ChristineMae"
   },
   {
     "year": "2024",
@@ -405,7 +428,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/original/vfzmm4APCGWqVPma1uVRUueOybr.jpg"
+    "poster": "https://image.tmdb.org/t/p/original/vfzmm4APCGWqVPma1uVRUueOybr.jpg",
+    "ship": "BmineNear"
   },
   {
     "year": "2024",
@@ -422,7 +446,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://dramalatam.com/wp-content/uploads/2024/11/apple-my-love-2-684x1024.jpg"
+    "poster": "https://dramalatam.com/wp-content/uploads/2024/11/apple-my-love-2-684x1024.jpg",
+    "ship": "OrmFolk"
   },
   {
     "year": "2024",
@@ -439,7 +464,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://m.media-amazon.com/images/M/MV5BOTgwMzEwZjQtZjY2NC00ZTZiLTgwZTctMTc3OWI3MDY0MzNkXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTgwMzEwZjQtZjY2NC00ZTZiLTgwZTctMTc3OWI3MDY0MzNkXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "ship": "NamtanFilm"
   },
   {
     "year": "2024",
@@ -456,7 +482,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/d0ZVlz_3f.jpg"
+    "poster": "https://i.mydramalist.com/d0ZVlz_3f.jpg",
+    "ship": null
   },
   {
     "year": "2024",
@@ -473,7 +500,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://pic8.iqiyipic.com/image/20251008/c4/8e/a_100588172_m_601_en_m1_260_360.jpg"
+    "poster": "https://pic8.iqiyipic.com/image/20251008/c4/8e/a_100588172_m_601_en_m1_260_360.jpg",
+    "ship": "Englot"
   },
   {
     "year": "2024",
@@ -490,7 +518,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/4ejZwr_4f.jpg"
+    "poster": "https://i.mydramalist.com/4ejZwr_4f.jpg",
+    "ship": null
   },
   {
     "year": "2024",
@@ -507,7 +536,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w342/9hzSnfoOkJelePdyCC3QuKrsuxd.jpg"
+    "poster": "https://image.tmdb.org/t/p/w342/9hzSnfoOkJelePdyCC3QuKrsuxd.jpg",
+    "ship": null
   },
   {
     "year": "2024",
@@ -519,12 +549,13 @@ export const titles = [
     "watchOn": "YouTube (JPC Series / Her&Hers)",
     "watchSource": "https://kisskh.at/list/1drQex93",
     "synopsis": "Ice acumula desgracias y descubre que su mala suerte solo podría romperse pasando siete días seguidos con su alma gemela, alguien nacida el mismo día que ella. Encontrarla se vuelve su misión.",
-    "pairing": null,
+    "pairing": "Ice Chutikan / Ice Irada",
     "premiereDate": null,
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": null
+    "poster": null,
+    "ship": null
   },
   {
     "year": "2024",
@@ -541,7 +572,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://mpics.mgronline.com/pics/Images/568000008149901.JPEG"
+    "poster": "https://mpics.mgronline.com/pics/Images/568000008149901.JPEG",
+    "ship": null
   },
   {
     "year": "2024",
@@ -558,7 +590,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://siamrath.co.th/assets/5ed05ef0-f3c7-413b-a3a7-ff4bfe54aa00"
+    "poster": "https://siamrath.co.th/assets/5ed05ef0-f3c7-413b-a3a7-ff4bfe54aa00",
+    "ship": "FreenBecky"
   },
   {
     "year": "2025",
@@ -570,12 +603,13 @@ export const titles = [
     "watchOn": "YouTube (SeriesSiam)",
     "watchSource": "https://MyDramalist.com/list/Lp6EKOr4?page=2",
     "synopsis": "Una antigua profecía vincula la sangre de una humana que acaba de cumplir veinte años, en noche de luna llena, con el poder de los vampiros. En esa oscuridad nace una atracción entre una humana y una vampira.",
-    "pairing": null,
+    "pairing": "Ice Chutikan / Ice Irada",
     "premiereDate": null,
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/817xjb_4f.jpg"
+    "poster": "https://i.mydramalist.com/817xjb_4f.jpg",
+    "ship": null
   },
   {
     "year": "2025",
@@ -587,12 +621,13 @@ export const titles = [
     "watchOn": "Por confirmar",
     "watchSource": "Sin fuente oficial localizada",
     "synopsis": "La historia continúa con una profecía sobre un linaje sagrado y lo que ocurre si una descendiente se convierte en vampira. El peligro vuelve con la luna nueva y a medianoche.",
-    "pairing": null,
+    "pairing": "Ice Chutikan / Ice Irada",
     "premiereDate": null,
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w500/ffXaxm6ZwlrLNjTFRamXMyqePPA.jpg"
+    "poster": "https://image.tmdb.org/t/p/w500/ffXaxm6ZwlrLNjTFRamXMyqePPA.jpg",
+    "ship": null
   },
   {
     "year": "2025",
@@ -609,7 +644,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-   "poster": "https://i.mydramalist.com/mO1Oqb_4c.jpg?v=1"
+    "poster": "https://i.mydramalist.com/mO1Oqb_4c.jpg?v=1",
+    "ship": null
   },
   {
     "year": "2025",
@@ -626,7 +662,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/original/qQpbtL8AoV7j7nF3f3GOi2fkUeQ.jpg"
+    "poster": "https://image.tmdb.org/t/p/original/qQpbtL8AoV7j7nF3f3GOi2fkUeQ.jpg",
+    "ship": null
   },
   {
     "year": "2025",
@@ -643,7 +680,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/3oArWe_4_c.jpg"
+    "poster": "https://i.mydramalist.com/3oArWe_4_c.jpg",
+    "ship": "EmiBonnie"
   },
   {
     "year": "2025",
@@ -660,7 +698,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/YY5bde_4c.jpg"
+    "poster": "https://i.mydramalist.com/YY5bde_4c.jpg",
+    "ship": null
   },
   {
     "year": "2025",
@@ -677,7 +716,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/735ExB_4c.jpg?v=1"
+    "poster": "https://i.mydramalist.com/735ExB_4c.jpg?v=1",
+    "ship": null
   },
   {
     "year": "2025",
@@ -694,7 +734,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": null
+    "poster": null,
+    "ship": null
   },
   {
     "year": "2025",
@@ -711,7 +752,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w276_and_h350_face/9X2xmdSSgibxaPZWic2Kfbf3imk.jpg"
+    "poster": "https://image.tmdb.org/t/p/w276_and_h350_face/9X2xmdSSgibxaPZWic2Kfbf3imk.jpg",
+    "ship": null
   },
   {
     "year": "2025",
@@ -728,7 +770,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://images.gl-central.com/posters/Reverse%20With%20Me.png"
+    "poster": "https://images.gl-central.com/posters/Reverse%20With%20Me.png",
+    "ship": null
   },
   {
     "year": "2025",
@@ -745,7 +788,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/original/ex2EZuwCfjPcy0MSBVt8cvQO9HH.jpg"
+    "poster": "https://image.tmdb.org/t/p/original/ex2EZuwCfjPcy0MSBVt8cvQO9HH.jpg",
+    "ship": null
   },
   {
     "year": "2025",
@@ -762,7 +806,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/original/b2xbT5m8oIvRIpL4BRfzTgAPUGR.jpg"
+    "poster": "https://image.tmdb.org/t/p/original/b2xbT5m8oIvRIpL4BRfzTgAPUGR.jpg",
+    "ship": null
   },
   {
     "year": "2025",
@@ -779,7 +824,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/mONnRJ_4c.jpg?v=1"
+    "poster": "https://i.mydramalist.com/mONnRJ_4c.jpg?v=1",
+    "ship": null
   },
   {
     "year": "2025",
@@ -796,7 +842,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w500/tAklrX2VvwaOMGKSkQCZnmWOO9z.jpg"
+    "poster": "https://image.tmdb.org/t/p/w500/tAklrX2VvwaOMGKSkQCZnmWOO9z.jpg",
+    "ship": null
   },
   {
     "year": "2025",
@@ -813,7 +860,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w342/lpeODZiR0ykfxULWEEo7ZXXgA4S.jpg"
+    "poster": "https://image.tmdb.org/t/p/w342/lpeODZiR0ykfxULWEEo7ZXXgA4S.jpg",
+    "ship": null
   },
   {
     "year": "2025",
@@ -830,7 +878,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/KpKpp8_4c.jpg"
+    "poster": "https://i.mydramalist.com/KpKpp8_4c.jpg",
+    "ship": null
   },
   {
     "year": "2025",
@@ -847,7 +896,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w276_and_h350_face/jPiSPYaWJyPPQKTkyhRuOEmoTa0.jpg"
+    "poster": "https://image.tmdb.org/t/p/w276_and_h350_face/jPiSPYaWJyPPQKTkyhRuOEmoTa0.jpg",
+    "ship": "SpritePiano"
   },
   {
     "year": "2025",
@@ -864,7 +914,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://artworks.thetvdb.com/banners/v4/series/461629/posters/67d9b00a5c13d.jpg"
+    "poster": "https://artworks.thetvdb.com/banners/v4/series/461629/posters/67d9b00a5c13d.jpg",
+    "ship": null
   },
   {
     "year": "2025",
@@ -881,7 +932,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w1280/1OQdUMciFphh2T7O4ajRdVp2LzO.jpg"
+    "poster": "https://image.tmdb.org/t/p/w1280/1OQdUMciFphh2T7O4ajRdVp2LzO.jpg",
+    "ship": "OrmFolk"
   },
   {
     "year": "2025",
@@ -898,7 +950,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/b3186V_4c.jpg?v=1"
+    "poster": "https://i.mydramalist.com/b3186V_4c.jpg?v=1",
+    "ship": null
   },
   {
     "year": "2025",
@@ -915,7 +968,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w300/slRTzIGVkMd9tjj9OMK0isTElax.jpg"
+    "poster": "https://image.tmdb.org/t/p/w300/slRTzIGVkMd9tjj9OMK0isTElax.jpg",
+    "ship": null
   },
   {
     "year": "2025",
@@ -932,7 +986,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/mO14v0_4f.jpg"
+    "poster": "https://i.mydramalist.com/mO14v0_4f.jpg",
+    "ship": null
   },
   {
     "year": "2025",
@@ -949,7 +1004,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w500/aa1YJ6007UI5FaQnXnKDR9mifpI.jpg"
+    "poster": "https://image.tmdb.org/t/p/w500/aa1YJ6007UI5FaQnXnKDR9mifpI.jpg",
+    "ship": null
   },
   {
     "year": "2025",
@@ -966,7 +1022,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://cdn.prod.website-files.com/6732f9bb668f1d81da367115/684f12dd24bd50bb3298d4df_teach-me-softly-gl-series.webp"
+    "poster": "https://cdn.prod.website-files.com/6732f9bb668f1d81da367115/684f12dd24bd50bb3298d4df_teach-me-softly-gl-series.webp",
+    "ship": null
   },
   {
     "year": "2025",
@@ -983,7 +1040,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w780/jvngR9CDWggkZHq7CvTI7ORSEdf.jpg"
+    "poster": "https://image.tmdb.org/t/p/w780/jvngR9CDWggkZHq7CvTI7ORSEdf.jpg",
+    "ship": null
   },
   {
     "year": "2025",
@@ -1000,7 +1058,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://cdn.prod.website-files.com/6732f9bb668f1d81da367115/6882f273f98ac177b2d91d11_as-you-wish-love-love-reset-gl.webp"
+    "poster": "https://cdn.prod.website-files.com/6732f9bb668f1d81da367115/6882f273f98ac177b2d91d11_as-you-wish-love-love-reset-gl.webp",
+    "ship": null
   },
   {
     "year": "2025",
@@ -1017,7 +1076,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": null
+    "poster": null,
+    "ship": null
   },
   {
     "year": "2025",
@@ -1034,7 +1094,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://megapx-assets.dcard.tw/images/0d063b37-2708-45d3-a70b-c6b74edd2677/1280.jpeg"
+    "poster": "https://megapx-assets.dcard.tw/images/0d063b37-2708-45d3-a70b-c6b74edd2677/1280.jpeg",
+    "ship": "EnjoyJune"
   },
   {
     "year": "2025",
@@ -1051,7 +1112,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/original/3rhPEpzbbJqUv0lmLD7niYoXyaw.jpg"
+    "poster": "https://image.tmdb.org/t/p/original/3rhPEpzbbJqUv0lmLD7niYoXyaw.jpg",
+    "ship": null
   },
   {
     "year": "2025",
@@ -1068,7 +1130,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": null
+    "poster": null,
+    "ship": null
   },
   {
     "year": "2025",
@@ -1085,7 +1148,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/vTichOEEvLJyN4aI75wqXRThgN8.jpg"
+    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/vTichOEEvLJyN4aI75wqXRThgN8.jpg",
+    "ship": null
   },
   {
     "year": "2025",
@@ -1102,7 +1166,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/mO14v0_4f.jpg"
+    "poster": "https://i.mydramalist.com/mO14v0_4f.jpg",
+    "ship": null
   },
   {
     "year": "2025",
@@ -1119,7 +1184,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/YYBW5B_4f.jpg"
+    "poster": "https://i.mydramalist.com/YYBW5B_4f.jpg",
+    "ship": null
   },
   {
     "year": "2025",
@@ -1136,7 +1202,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://digitalmore.co/wp-content/uploads/2025/07/GMM-04.jpg"
+    "poster": "https://digitalmore.co/wp-content/uploads/2025/07/GMM-04.jpg",
+    "ship": "MilkLove"
   },
   {
     "year": "2025",
@@ -1153,7 +1220,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": null
+    "poster": null,
+    "ship": null
   },
   {
     "year": "2025",
@@ -1170,7 +1238,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/lB3H09ERUfsCNply59pG7kddsMU.jpg"
+    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/lB3H09ERUfsCNply59pG7kddsMU.jpg",
+    "ship": null
   },
   {
     "year": "2025",
@@ -1187,7 +1256,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://www.tvguide.or.jp/wp/wp-content/uploads/2025/12/ott_251219_03_01.jpg"
+    "poster": "https://www.tvguide.or.jp/wp/wp-content/uploads/2025/12/ott_251219_03_01.jpg",
+    "ship": "LingOrm"
   },
   {
     "year": "2025",
@@ -1204,7 +1274,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": null
+    "poster": null,
+    "ship": null
   },
   {
     "year": "2025",
@@ -1221,7 +1292,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/O8ZXKb_4c.jpg"
+    "poster": "https://i.mydramalist.com/O8ZXKb_4c.jpg",
+    "ship": "LMSY"
   },
   {
     "year": "2025",
@@ -1233,12 +1305,13 @@ export const titles = [
     "watchOn": "Por confirmar",
     "watchSource": "MyDramaList",
     "synopsis": "Sky, escritora, encuentra una vivienda asequible cerca de su trabajo. Lo que no sabe es que la casa guarda un secreto oculto durante veinte años.",
-    "pairing": null,
+    "pairing": "Arling / Kitty",
     "premiereDate": null,
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/O8p50Y_4c.jpg?v=1"
+    "poster": "https://i.mydramalist.com/O8p50Y_4c.jpg?v=1",
+    "ship": null
   },
   {
     "year": "2025",
@@ -1255,7 +1328,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w780/qslpRileNFeAgOjivvhTiO2mbS1.jpg"
+    "poster": "https://image.tmdb.org/t/p/w780/qslpRileNFeAgOjivvhTiO2mbS1.jpg",
+    "ship": "FayMay"
   },
   {
     "year": "2025",
@@ -1272,7 +1346,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/YYDkzA_4f.jpg"
+    "poster": "https://i.mydramalist.com/YYDkzA_4f.jpg",
+    "ship": null
   },
   {
     "year": "2025",
@@ -1289,7 +1364,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/JBy7wo_4f.jpg"
+    "poster": "https://i.mydramalist.com/JBy7wo_4f.jpg",
+    "ship": null
   },
   {
     "year": "2025",
@@ -1306,7 +1382,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/original/9QEGMZPaJ60Eq44Z1cHsBhxcfH0.jpg"
+    "poster": "https://image.tmdb.org/t/p/original/9QEGMZPaJ60Eq44Z1cHsBhxcfH0.jpg",
+    "ship": null
   },
   {
     "year": "2025",
@@ -1323,7 +1400,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w342/fLBHTdk1w9FJV64OzwrFGMuWLxW.jpg"
+    "poster": "https://image.tmdb.org/t/p/w342/fLBHTdk1w9FJV64OzwrFGMuWLxW.jpg",
+    "ship": null
   },
   {
     "year": "2025",
@@ -1340,7 +1418,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/g06DVP_4_c.jpg"
+    "poster": "https://i.mydramalist.com/g06DVP_4_c.jpg",
+    "ship": null
   },
   {
     "year": "2025",
@@ -1357,7 +1436,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/YYVKLB_4f.jpg"
+    "poster": "https://i.mydramalist.com/YYVKLB_4f.jpg",
+    "ship": null
   },
   {
     "year": "2025",
@@ -1374,7 +1454,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/PxDyW3_4f.jpg"
+    "poster": "https://i.mydramalist.com/PxDyW3_4f.jpg",
+    "ship": null
   },
   {
     "year": "2025",
@@ -1391,7 +1472,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/3oKOLW_4f.jpg"
+    "poster": "https://i.mydramalist.com/3oKOLW_4f.jpg",
+    "ship": null
   },
   {
     "year": "2025",
@@ -1408,7 +1490,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://www.daradaily.com/module/ckfinder/userfiles/images/KaoJaneJaneKao%20(2).jpg"
+    "poster": "https://www.daradaily.com/module/ckfinder/userfiles/images/KaoJaneJaneKao%20(2).jpg",
+    "ship": null
   },
   {
     "year": "2025",
@@ -1425,7 +1508,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w342/vyvsJk2eBoLPYUgy4Y5fbjCrqgH.jpg"
+    "poster": "https://image.tmdb.org/t/p/w342/vyvsJk2eBoLPYUgy4Y5fbjCrqgH.jpg",
+    "ship": null
   },
   {
     "year": "2025",
@@ -1442,7 +1526,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/original/76CSj8q6hculxjcveblg6q8oOu1.jpg"
+    "poster": "https://image.tmdb.org/t/p/original/76CSj8q6hculxjcveblg6q8oOu1.jpg",
+    "ship": null
   },
   {
     "year": "2025",
@@ -1459,7 +1544,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.etsystatic.com/49481357/r/il/fa127f/7346649759/il_340x270.7346649759_eogh.jpg"
+    "poster": "https://i.etsystatic.com/49481357/r/il/fa127f/7346649759/il_340x270.7346649759_eogh.jpg",
+    "ship": null
   },
   {
     "year": "2025",
@@ -1476,7 +1562,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/nOLRO6_4c.jpg?v=1"
+    "poster": "https://i.mydramalist.com/nOLRO6_4c.jpg?v=1",
+    "ship": null
   },
   {
     "year": "2025",
@@ -1493,7 +1580,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.makewebeasy.net/makeweb/r_640x640/Ewl7EdAVj/DefaultData/92173.jpg?v=202405291424"
+    "poster": "https://image.makewebeasy.net/makeweb/r_640x640/Ewl7EdAVj/DefaultData/92173.jpg?v=202405291424",
+    "ship": null
   },
   {
     "year": "2025",
@@ -1510,7 +1598,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w342/8nK6YdSSXXKn5o0HFc46Y5wH73B.jpg"
+    "poster": "https://image.tmdb.org/t/p/w342/8nK6YdSSXXKn5o0HFc46Y5wH73B.jpg",
+    "ship": "Englot"
   },
   {
     "year": "2025",
@@ -1527,7 +1616,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/JBbdwm_4f.jpg"
+    "poster": "https://i.mydramalist.com/JBbdwm_4f.jpg",
+    "ship": "LenaMiu"
   },
   {
     "year": "2025",
@@ -1544,7 +1634,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/g0Q8A1_4c.jpg"
+    "poster": "https://i.mydramalist.com/g0Q8A1_4c.jpg",
+    "ship": null
   },
   {
     "year": "2025",
@@ -1561,7 +1652,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-NEfCEXUlM76bhAIWuDwV5dWaFxPL014JLH6io9vTy5CEKqcLEsMceSDr2rk25nKDxCsXNqQ8MLBi1u_gKTTCpn-eniczL-iLqNI-q88DnuJoHJCPqsf2K-GtazJZojtqQmez2Gn8lkvUFI447sDNF2koTB_VSwBVCVx_1awmDUWqY1h1f5AuTyYsjMEc/s16000-rw/20250928_050209.jpg"
+    "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-NEfCEXUlM76bhAIWuDwV5dWaFxPL014JLH6io9vTy5CEKqcLEsMceSDr2rk25nKDxCsXNqQ8MLBi1u_gKTTCpn-eniczL-iLqNI-q88DnuJoHJCPqsf2K-GtazJZojtqQmez2Gn8lkvUFI447sDNF2koTB_VSwBVCVx_1awmDUWqY1h1f5AuTyYsjMEc/s16000-rw/20250928_050209.jpg",
+    "ship": null
   },
   {
     "year": "2025",
@@ -1578,7 +1670,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaAPp7V2bM0JRBLYhDxBtCewLrgCYnkrWoELnVKJGRDI-y8xfpti5obDOh1iixAQ6mzKF3b-zT3kK7z8_qnhsTFqteJxjXbKngn7gETaMJBJlipRRfs08_gwkflhCChMWQB4oF4CEzNe1bEk5DubkBIJkf-tw_sYgX7D__OAoU9D8UmSHtfgRozSLr-DuU/s16000-rw/20250613_203624.jpg"
+    "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaAPp7V2bM0JRBLYhDxBtCewLrgCYnkrWoELnVKJGRDI-y8xfpti5obDOh1iixAQ6mzKF3b-zT3kK7z8_qnhsTFqteJxjXbKngn7gETaMJBJlipRRfs08_gwkflhCChMWQB4oF4CEzNe1bEk5DubkBIJkf-tw_sYgX7D__OAoU9D8UmSHtfgRozSLr-DuU/s16000-rw/20250613_203624.jpg",
+    "ship": "MablePangjie"
   },
   {
     "year": "2025",
@@ -1595,7 +1688,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/81Oped_4f.jpg"
+    "poster": "https://i.mydramalist.com/81Oped_4f.jpg",
+    "ship": null
   },
   {
     "year": "2025",
@@ -1612,7 +1706,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/original/rnMUs1YQN1yDiwAJtseg5QEY63M.jpg"
+    "poster": "https://image.tmdb.org/t/p/original/rnMUs1YQN1yDiwAJtseg5QEY63M.jpg",
+    "ship": null
   },
   {
     "year": "2025",
@@ -1629,7 +1724,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://sgp1.digitaloceanspaces.com/girlslove.org/media/media/Like-a-Palette-67958cbb.jpg"
+    "poster": "https://sgp1.digitaloceanspaces.com/girlslove.org/media/media/Like-a-Palette-67958cbb.jpg",
+    "ship": null
   },
   {
     "year": "2025",
@@ -1641,12 +1737,13 @@ export const titles = [
     "watchOn": "YouTube (GMMTV OFFICIAL)",
     "watchSource": "https://en.wikipedia.org/wiki/Muteluv",
     "synopsis": "Antología de comedia romántica sobrenatural con siete historias cortas. Sus protagonistas recurren a creencias, rituales y fuerzas espirituales para intentar alcanzar sus metas y encontrar el amor.",
-    "pairing": null,
+    "pairing": "Jan / JingJing",
     "premiereDate": "2025-08-25",
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/JB7mNX_4f.jpg"
+    "poster": "https://i.mydramalist.com/JB7mNX_4f.jpg",
+    "ship": "JanJingJing"
   },
   {
     "year": "2025",
@@ -1663,7 +1760,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w500/AklPX1b6x5raK2YvKS6KNz3gTuN.jpg"
+    "poster": "https://image.tmdb.org/t/p/w500/AklPX1b6x5raK2YvKS6KNz3gTuN.jpg",
+    "ship": null
   },
   {
     "year": "2026",
@@ -1680,7 +1778,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://cdn.prod.website-files.com/6732f9bb668f1d81da367115/6974fac4d6f234606ffe5145_Four-Elements%20-The-Earth-gl-series-1.webp"
+    "poster": "https://cdn.prod.website-files.com/6732f9bb668f1d81da367115/6974fac4d6f234606ffe5145_Four-Elements%20-The-Earth-gl-series-1.webp",
+    "ship": "AppleMim"
   },
   {
     "year": "2026",
@@ -1697,7 +1796,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0xEhqSgSf_2GMcOCCOtNDDaeAISznUIS5TGOAOj0_Ugc-TudCA_DOHA2uUBf3tiPpCQSG7B3w7uYRG8JDssfkEbZpwawlaEj-TWzKF0LapMfUDyp61U0VED5SK8N3afDfQPBKhOTaePvDruW_SOJTBJk-fqlrVNVfaEsBLpxBOtbih2-BJkSy-LlIjgs/s16000-rw/Screenshot_2026-01-10-00-16-29-568-edit_com.twitter.android.webp"
+    "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0xEhqSgSf_2GMcOCCOtNDDaeAISznUIS5TGOAOj0_Ugc-TudCA_DOHA2uUBf3tiPpCQSG7B3w7uYRG8JDssfkEbZpwawlaEj-TWzKF0LapMfUDyp61U0VED5SK8N3afDfQPBKhOTaePvDruW_SOJTBJk-fqlrVNVfaEsBLpxBOtbih2-BJkSy-LlIjgs/s16000-rw/Screenshot_2026-01-10-00-16-29-568-edit_com.twitter.android.webp",
+    "ship": "BamBamBaipor"
   },
   {
     "year": "2026",
@@ -1714,7 +1814,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://dramalatam.com/wp-content/uploads/2026/01/i-wanna-be-suptar-500x650.webp"
+    "poster": "https://dramalatam.com/wp-content/uploads/2026/01/i-wanna-be-suptar-500x650.webp",
+    "ship": "LillyBelle"
   },
   {
     "year": "2026",
@@ -1731,7 +1832,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/original//jQvrRQgHpGqUCc5oT3GxSfvDWqO.jpg"
+    "poster": "https://image.tmdb.org/t/p/original//jQvrRQgHpGqUCc5oT3GxSfvDWqO.jpg",
+    "ship": "TungpangJessie"
   },
   {
     "year": "2026",
@@ -1748,7 +1850,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/original/gg1DuZmx7BrjFToQI5S4GuRYVii.jpg"
+    "poster": "https://image.tmdb.org/t/p/original/gg1DuZmx7BrjFToQI5S4GuRYVii.jpg",
+    "ship": "NattyYeepun"
   },
   {
     "year": "2026",
@@ -1765,7 +1868,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w342/pltdLEu60hpvcHKSPunNbTvmnsS.jpg"
+    "poster": "https://image.tmdb.org/t/p/w342/pltdLEu60hpvcHKSPunNbTvmnsS.jpg",
+    "ship": null
   },
   {
     "year": "2026",
@@ -1782,7 +1886,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://cdn.prod.website-files.com/6732f9bb668f1d81da367115/699fbf174c615c5877a21f0d_my-only-sunshine-gl.webp"
+    "poster": "https://cdn.prod.website-files.com/6732f9bb668f1d81da367115/699fbf174c615c5877a21f0d_my-only-sunshine-gl.webp",
+    "ship": "AtomMer"
   },
   {
     "year": "2026",
@@ -1799,7 +1904,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://images.sapphicsignal.com/img/b08550fe95eb2df7575ff7cb23fa46876b4e5e9dd72b87fe78d444088c450380.jpg"
+    "poster": "https://images.sapphicsignal.com/img/b08550fe95eb2df7575ff7cb23fa46876b4e5e9dd72b87fe78d444088c450380.jpg",
+    "ship": null
   },
   {
     "year": "2026",
@@ -1816,7 +1922,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/73Jq1j_4c.jpg"
+    "poster": "https://i.mydramalist.com/73Jq1j_4c.jpg",
+    "ship": "MilkLove"
   },
   {
     "year": "2026",
@@ -1833,7 +1940,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://assets.glflix.io/the-water-four-elements-gl-series-1.webp"
+    "poster": "https://assets.glflix.io/the-water-four-elements-gl-series-1.webp",
+    "ship": "Englot"
   },
   {
     "year": "2026",
@@ -1850,7 +1958,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w342/bbkBOWgIHAEGlGlQBlIbCESuKzT.jpg"
+    "poster": "https://image.tmdb.org/t/p/w342/bbkBOWgIHAEGlGlQBlIbCESuKzT.jpg",
+    "ship": null
   },
   {
     "year": "2026",
@@ -1867,7 +1976,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg65dUZUWmE9MooYrXZ1kkImV0_Sj8Gy50TxM6nsMqBqkYG6TtlerJlKSP3YNF5Hw0XK-FeCKmLRJJnVeecek-1ZkwZxIaNDP9Kj3Y3NDy5praQDCLZWPuwRBKciDz10MnUrybLQ1MwWLwRZfjnE5-fE5Z7ai4rVvZ-zQy-tN8WLvk_X5MXYznHFUKZ26s/w426-h330-p-k-no-nu/HDMD-9JXkAEmo2J.jpeg=w72-h72-p-k-no-nu"
+    "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg65dUZUWmE9MooYrXZ1kkImV0_Sj8Gy50TxM6nsMqBqkYG6TtlerJlKSP3YNF5Hw0XK-FeCKmLRJJnVeecek-1ZkwZxIaNDP9Kj3Y3NDy5praQDCLZWPuwRBKciDz10MnUrybLQ1MwWLwRZfjnE5-fE5Z7ai4rVvZ-zQy-tN8WLvk_X5MXYznHFUKZ26s/w426-h330-p-k-no-nu/HDMD-9JXkAEmo2J.jpeg=w72-h72-p-k-no-nu",
+    "ship": null
   },
   {
     "year": "2026",
@@ -1884,7 +1994,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://glthai.com/wp-content/uploads/poster-hometown-romance-2-480x650.webp"
+    "poster": "https://glthai.com/wp-content/uploads/poster-hometown-romance-2-480x650.webp",
+    "ship": "LMSY"
   },
   {
     "year": "2026",
@@ -1901,7 +2012,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/b3AAkL_3f.jpg"
+    "poster": "https://i.mydramalist.com/b3AAkL_3f.jpg",
+    "ship": null
   },
   {
     "year": "2026",
@@ -1918,7 +2030,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w300/kwaFICOw9wyh0k6mCLurCU1pLjA.jpg"
+    "poster": "https://image.tmdb.org/t/p/w300/kwaFICOw9wyh0k6mCLurCU1pLjA.jpg",
+    "ship": null
   },
   {
     "year": "2026",
@@ -1935,7 +2048,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjf9h17alM0KVFN_iXftFrsAp-A3IzPYpL288QqEB1S3ZhRT9fLtcR0YntiNwkCp8iLhA1sKo28JZiahewyyt5kDRCoLJdWv2buRfp_3etkcLPPX4RgCxAZ8Dx5mehxk8ETLMcI6WcXwUA45NdNd3RF0uNacsT6I0TCqrbj0HInf8cn6AYj6-wMt-BoNSDc/s16000-rw/Screenshot_2026-01-12-10-26-45-462-edit_com.android.chrome.webp"
+    "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjf9h17alM0KVFN_iXftFrsAp-A3IzPYpL288QqEB1S3ZhRT9fLtcR0YntiNwkCp8iLhA1sKo28JZiahewyyt5kDRCoLJdWv2buRfp_3etkcLPPX4RgCxAZ8Dx5mehxk8ETLMcI6WcXwUA45NdNd3RF0uNacsT6I0TCqrbj0HInf8cn6AYj6-wMt-BoNSDc/s16000-rw/Screenshot_2026-01-12-10-26-45-462-edit_com.android.chrome.webp",
+    "ship": "JanJingJing"
   },
   {
     "year": "2026",
@@ -1952,7 +2066,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://phimmoichill1.online/storage/images/lan-nua-den-ben-em/lan-nua-den-ben-em-poster.jpg"
+    "poster": "https://phimmoichill1.online/storage/images/lan-nua-den-ben-em/lan-nua-den-ben-em-poster.jpg",
+    "ship": null
   },
   {
     "year": "2026",
@@ -1969,7 +2084,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheIIemYqePYSaUM4MhrnfnSAAFD0peKV6vFyxspce9eHzq-sddOhKmR4kLD0LsLbGdNME6-7pJwzJvROLSa9zzg6i1h4e2gHt-wA2FC_dxw0WertpkndHQb1QUo5IYPKA9mFsdcpDuLMZFqhq6V4HTZ3Ia6_0k2jAx-5UBBBqAKwQW6eHVIuWQkpsKm9A/s16000-rw/Screenshot_2026-03-23-21-35-38-478-edit_com.android.chrome.webp"
+    "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheIIemYqePYSaUM4MhrnfnSAAFD0peKV6vFyxspce9eHzq-sddOhKmR4kLD0LsLbGdNME6-7pJwzJvROLSa9zzg6i1h4e2gHt-wA2FC_dxw0WertpkndHQb1QUo5IYPKA9mFsdcpDuLMZFqhq6V4HTZ3Ia6_0k2jAx-5UBBBqAKwQW6eHVIuWQkpsKm9A/s16000-rw/Screenshot_2026-03-23-21-35-38-478-edit_com.android.chrome.webp",
+    "ship": "FreenBecky"
   },
   {
     "year": "2026",
@@ -1986,7 +2102,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w500/ou5qyjknxdzot8zLw58eod3edPc.jpg"
+    "poster": "https://image.tmdb.org/t/p/w500/ou5qyjknxdzot8zLw58eod3edPc.jpg",
+    "ship": null
   },
   {
     "year": "2026",
@@ -2003,7 +2120,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://www.acmodasi.com.ua/amdb/images/tv/w360/32/11/rental-love-lab-2026-1601159.webp"
+    "poster": "https://www.acmodasi.com.ua/amdb/images/tv/w360/32/11/rental-love-lab-2026-1601159.webp",
+    "ship": null
   },
   {
     "year": "2026",
@@ -2020,7 +2138,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://prjipata.com/wp-content/uploads/2026/05/1779844314745.jpg"
+    "poster": "https://prjipata.com/wp-content/uploads/2026/05/1779844314745.jpg",
+    "ship": null
   },
   {
     "year": "2026",
@@ -2037,7 +2156,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w780/b0mNVhcpFEu1fuWsBgaduRBb2RD.jpg"
+    "poster": "https://image.tmdb.org/t/p/w780/b0mNVhcpFEu1fuWsBgaduRBb2RD.jpg",
+    "ship": "LingOrm"
   },
   {
     "year": "2026",
@@ -2054,7 +2174,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/nxAH0H8WThuXAfRp3510vOHbGQc.jpg"
+    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/nxAH0H8WThuXAfRp3510vOHbGQc.jpg",
+    "ship": "OrmFolk"
   },
   {
     "year": "2026",
@@ -2071,7 +2192,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w276_and_h350_face/jb7rTyqZecAxjPDm35lDZRmh4mv.jpg"
+    "poster": "https://image.tmdb.org/t/p/w276_and_h350_face/jb7rTyqZecAxjPDm35lDZRmh4mv.jpg",
+    "ship": null
   },
   {
     "year": "2026",
@@ -2088,7 +2210,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://tiermaker.com/images/media/template_images/2024/19569777/tha-gl-19569777/vxlwom4c.png"
+    "poster": "https://tiermaker.com/images/media/template_images/2024/19569777/tha-gl-19569777/vxlwom4c.png",
+    "ship": "NamneungNoey"
   },
   {
     "year": "2026",
@@ -2105,7 +2228,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/O8Pz8g_3f.jpg"
+    "poster": "https://i.mydramalist.com/O8Pz8g_3f.jpg",
+    "ship": null
   },
   {
     "year": "2026",
@@ -2122,7 +2246,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w342/oAhfj5qv80jFgEriFm3frEjjwMT.jpg"
+    "poster": "https://image.tmdb.org/t/p/w342/oAhfj5qv80jFgEriFm3frEjjwMT.jpg",
+    "ship": "EmiBonnie"
   },
   {
     "year": "2026",
@@ -2139,7 +2264,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://cms.dmpcdn.com/ugcarticle/2026/09/09/4be37990-ac31-11f1-bb3a-73bf5f226f3b_webp_original.webp"
+    "poster": "https://cms.dmpcdn.com/ugcarticle/2026/09/09/4be37990-ac31-11f1-bb3a-73bf5f226f3b_webp_original.webp",
+    "ship": null
   },
   {
     "year": "2026",
@@ -2156,7 +2282,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://nomundinhodogl.com/wp-content/uploads/2026/10/Dont-Say-No-Yet-%E2%80%94-divulgacao-oficial-Hour-Channel.jpg"
+    "poster": "https://nomundinhodogl.com/wp-content/uploads/2026/10/Dont-Say-No-Yet-%E2%80%94-divulgacao-oficial-Hour-Channel.jpg",
+    "ship": null
   },
   {
     "year": "2026",
@@ -2173,7 +2300,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://media.gl-source.com/content-posters/1793832891541-lm5so9.webp"
+    "poster": "https://media.gl-source.com/content-posters/1793832891541-lm5so9.webp",
+    "ship": null
   },
   {
     "year": "2026",
@@ -2190,7 +2318,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/PeX3LR_4c.jpg"
+    "poster": "https://i.mydramalist.com/PeX3LR_4c.jpg",
+    "ship": null
   },
   {
     "year": "2026",
@@ -2207,7 +2336,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": null
+    "poster": null,
+    "ship": null
   },
   {
     "year": "2026",
@@ -2224,7 +2354,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": null
+    "poster": null,
+    "ship": null
   },
   {
     "year": "2026",
@@ -2241,7 +2372,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": null
+    "poster": null,
+    "ship": null
   },
   {
     "year": "2026",
@@ -2258,7 +2390,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/gOyPRo_3f.jpg"
+    "poster": "https://i.mydramalist.com/gOyPRo_3f.jpg",
+    "ship": null
   },
   {
     "year": "2026",
@@ -2276,7 +2409,8 @@ export const titles = [
     "airingDay": "viernes",
     "airingTimeTH": "20:30",
     "airedEpisodes": 5,
-    "poster": "https://media.gl-source.com/content-posters/1792679073562-c4hgqp.webp"
+    "poster": "https://media.gl-source.com/content-posters/1792679073562-c4hgqp.webp",
+    "ship": null
   },
   {
     "year": "2026",
@@ -2293,7 +2427,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://webasiapress.com/wp-content/uploads/2026/08/JULIETJULIET2026-819x1024.jpg"
+    "poster": "https://webasiapress.com/wp-content/uploads/2026/08/JULIETJULIET2026-819x1024.jpg",
+    "ship": null
   },
   {
     "year": "2026",
@@ -2310,7 +2445,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://s.isanook.com/mv/0/ud/38/190814/397282.jpg?ip/resize/w728/q80/jpg"
+    "poster": "https://s.isanook.com/mv/0/ud/38/190814/397282.jpg?ip/resize/w728/q80/jpg",
+    "ship": null
   },
   {
     "year": "2026",
@@ -2328,7 +2464,8 @@ export const titles = [
     "airingDay": "sábado",
     "airingTimeTH": "20:00",
     "airedEpisodes": 5,
-    "poster": "https://image.tmdb.org/t/p/w342/yJNbQXbOOpFlgmLnkEieIgwtilZ.jpg"
+    "poster": "https://image.tmdb.org/t/p/w342/yJNbQXbOOpFlgmLnkEieIgwtilZ.jpg",
+    "ship": "MeenaAoom"
   },
   {
     "year": "2026",
@@ -2346,7 +2483,8 @@ export const titles = [
     "airingDay": "miércoles",
     "airingTimeTH": "19:00",
     "airedEpisodes": 2,
-    "poster": "https://i.mydramalist.com/Knne3q_3f.jpg"
+    "poster": "https://i.mydramalist.com/Knne3q_3f.jpg",
+    "ship": null
   },
   {
     "year": "2026",
@@ -2363,7 +2501,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://dramalatam.com/wp-content/uploads/2025/12/bake-love-feeling-500x650.webp"
+    "poster": "https://dramalatam.com/wp-content/uploads/2025/12/bake-love-feeling-500x650.webp",
+    "ship": "ViewMim"
   },
   {
     "year": "2026",
@@ -2380,7 +2519,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://cdn.buymeacoffee.com/uploads/rewards/2026-08-09/1/093142_BEAUTY_AND_THE_BIKE.png@1200w_0e.png"
+    "poster": "https://cdn.buymeacoffee.com/uploads/rewards/2026-08-09/1/093142_BEAUTY_AND_THE_BIKE.png@1200w_0e.png",
+    "ship": null
   },
   {
     "year": "2026",
@@ -2397,7 +2537,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://img.gagaoolala.com/media/cbf431e4-686467w-lg.jpg"
+    "poster": "https://img.gagaoolala.com/media/cbf431e4-686467w-lg.jpg",
+    "ship": null
   },
   {
     "year": "2026",
@@ -2414,7 +2555,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w300/3pqkS0JmMmGWB7HLJXSEm0LoQdw.jpg"
+    "poster": "https://image.tmdb.org/t/p/w300/3pqkS0JmMmGWB7HLJXSEm0LoQdw.jpg",
+    "ship": null
   },
   {
     "year": "2026",
@@ -2432,7 +2574,8 @@ export const titles = [
     "airingDay": "miércoles",
     "airingTimeTH": "20:30",
     "airedEpisodes": 8,
-    "poster": "https://img.betaseries.com/iI7HVTtp8PjKX5SGvJrNWUaqqvw=/600x900/smart/https%3A%2F%2Fpictures.betaseries.com%2Ffonds%2Fposter%2F03efa6eec5ade91ded572f55044eb12c.jpg"
+    "poster": "https://img.betaseries.com/iI7HVTtp8PjKX5SGvJrNWUaqqvw=/600x900/smart/https%3A%2F%2Fpictures.betaseries.com%2Ffonds%2Fposter%2F03efa6eec5ade91ded572f55044eb12c.jpg",
+    "ship": null
   },
   {
     "year": "2026",
@@ -2449,7 +2592,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w780//7sqx9jaV9HHvy7xQ5sIxbuW2gf9.jpg"
+    "poster": "https://image.tmdb.org/t/p/w780//7sqx9jaV9HHvy7xQ5sIxbuW2gf9.jpg",
+    "ship": null
   },
   {
     "year": "2026",
@@ -2466,7 +2610,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://megapx-assets.dcard.tw/images/384db5b4-6909-47bf-9cfd-c5aaa17c8bf5/1280.jpeg"
+    "poster": "https://megapx-assets.dcard.tw/images/384db5b4-6909-47bf-9cfd-c5aaa17c8bf5/1280.jpeg",
+    "ship": "OrmFolk"
   },
   {
     "year": "2026",
@@ -2483,7 +2628,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://nomundinhodogl.com/wp-content/uploads/2026/09/did-you-know.jpg.webp"
+    "poster": "https://nomundinhodogl.com/wp-content/uploads/2026/09/did-you-know.jpg.webp",
+    "ship": null
   },
   {
     "year": "2026",
@@ -2500,7 +2646,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w400/q2zHzibNbsatTUBQQumdQRAAzqC.jpg"
+    "poster": "https://image.tmdb.org/t/p/w400/q2zHzibNbsatTUBQQumdQRAAzqC.jpg",
+    "ship": "MilkLove"
   },
   {
     "year": "2026",
@@ -2518,7 +2665,8 @@ export const titles = [
     "airingDay": "sábado",
     "airingTimeTH": "22:30",
     "airedEpisodes": 2,
-    "poster": "https://www.thaiupdate.info/wp-content/uploads/2026/10/Diana-Yoshi-%E2%80%94-My-Boss-I-Love-You.jpeg"
+    "poster": "https://www.thaiupdate.info/wp-content/uploads/2026/10/Diana-Yoshi-%E2%80%94-My-Boss-I-Love-You.jpeg",
+    "ship": null
   },
   {
     "year": "2026",
@@ -2535,7 +2683,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/KpR2p8_4f.jpg"
+    "poster": "https://i.mydramalist.com/KpR2p8_4f.jpg",
+    "ship": "NamtanFilm"
   },
   {
     "year": "2026",
@@ -2552,7 +2701,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/original/h1zB3m2yunfXLwNHwU7T7iqIKjn.jpg"
+    "poster": "https://image.tmdb.org/t/p/original/h1zB3m2yunfXLwNHwU7T7iqIKjn.jpg",
+    "ship": null
   },
   {
     "year": "2026",
@@ -2570,7 +2720,8 @@ export const titles = [
     "airingDay": "domingo",
     "airingTimeTH": "22:30",
     "airedEpisodes": 5,
-    "poster": "https://i.mydramalist.com/zvBwVW_4f.jpg"
+    "poster": "https://i.mydramalist.com/zvBwVW_4f.jpg",
+    "ship": "OrmFolk"
   },
   {
     "year": "2026",
@@ -2587,7 +2738,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/8Q0NxW_3f.jpg"
+    "poster": "https://i.mydramalist.com/8Q0NxW_3f.jpg",
+    "ship": "TungpangJessie"
   },
   {
     "year": "2026",
@@ -2604,7 +2756,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": null
+    "poster": null,
+    "ship": null
   },
   {
     "year": "2026",
@@ -2622,7 +2775,8 @@ export const titles = [
     "airingDay": "jueves",
     "airingTimeTH": "20:00",
     "airedEpisodes": 9,
-    "poster": "https://image.tmdb.org/t/p/original/lJGVgDmTsmvkWeg7hKfkW15KZPR.jpg"
+    "poster": "https://image.tmdb.org/t/p/original/lJGVgDmTsmvkWeg7hKfkW15KZPR.jpg",
+    "ship": null
   },
   {
     "year": "2026",
@@ -2639,7 +2793,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEisgYb0F1sK0FzPXjPunpGB9Gcy-4tvtuyb06soK_zSL1jvSyHHKnFLRmz-G88D4V-tXAm_H6enSRrml62tS29lZ_0ehQgHMJvottgnQYbuGSSIQ7W7J2sinUD9ij483MI0WBkFATYDBH9D8IqM0Qtg02oJIwpqdhxPzbalnF8Ltwxu3hB-XyHQPLnRkhw/s16000-rw/Screenshot_2026-04-24-19-36-14-416-edit_com.twitter.android_11zon.jpg"
+    "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEisgYb0F1sK0FzPXjPunpGB9Gcy-4tvtuyb06soK_zSL1jvSyHHKnFLRmz-G88D4V-tXAm_H6enSRrml62tS29lZ_0ehQgHMJvottgnQYbuGSSIQ7W7J2sinUD9ij483MI0WBkFATYDBH9D8IqM0Qtg02oJIwpqdhxPzbalnF8Ltwxu3hB-XyHQPLnRkhw/s16000-rw/Screenshot_2026-04-24-19-36-14-416-edit_com.twitter.android_11zon.jpg",
+    "ship": null
   },
   {
     "year": "2026",
@@ -2657,7 +2812,8 @@ export const titles = [
     "airingDay": "sábado",
     "airingTimeTH": "21:30",
     "airedEpisodes": 5,
-    "poster": "https://thaiglwiki.com/wp-content/uploads/2026/11/NRdwEA_4c.jpg"
+    "poster": "https://thaiglwiki.com/wp-content/uploads/2026/11/NRdwEA_4c.jpg",
+    "ship": "WaifhaTonkhaw"
   },
   {
     "year": "2026",
@@ -2674,7 +2830,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/VXnd80_4f.jpg"
+    "poster": "https://i.mydramalist.com/VXnd80_4f.jpg",
+    "ship": "LenaMiu"
   },
   {
     "year": "2026",
@@ -2691,7 +2848,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/original/zPh3Pu9A8raTlFfeqpmyUIICIqe.jpg"
+    "poster": "https://image.tmdb.org/t/p/original/zPh3Pu9A8raTlFfeqpmyUIICIqe.jpg",
+    "ship": "AndaLookkaew"
   },
   {
     "year": "2026",
@@ -2708,7 +2866,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/b3AAkL_3f.jpg"
+    "poster": "https://i.mydramalist.com/b3AAkL_3f.jpg",
+    "ship": null
   },
   {
     "year": "2026",
@@ -2725,7 +2884,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.makewebeasy.net/makeweb/0/Ewl7EdAVj/DefaultData/157690.jpg"
+    "poster": "https://image.makewebeasy.net/makeweb/0/Ewl7EdAVj/DefaultData/157690.jpg",
+    "ship": null
   },
   {
     "year": "2026",
@@ -2742,7 +2902,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/5vXKew_4f.jpg"
+    "poster": "https://i.mydramalist.com/5vXKew_4f.jpg",
+    "ship": null
   },
   {
     "year": "2026",
@@ -2759,7 +2920,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://rophim.coupons/wp-content/uploads/2026/11/loi-tinh-doi-lua-phan-1-1840-400x650.jpg"
+    "poster": "https://rophim.coupons/wp-content/uploads/2026/11/loi-tinh-doi-lua-phan-1-1840-400x650.jpg",
+    "ship": null
   },
   {
     "year": "2026",
@@ -2776,7 +2938,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://media.themoviedb.org/t/p/w300_and_h450_bestv2/1zyiEoW1pTxUPfTE4Mg9iX2FdhA.jpg"
+    "poster": "https://media.themoviedb.org/t/p/w300_and_h450_bestv2/1zyiEoW1pTxUPfTE4Mg9iX2FdhA.jpg",
+    "ship": null
   },
   {
     "year": "2026",
@@ -2793,7 +2956,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w500/v8f2vj5ZKqH4z0Q1DslNoNrCKHl.jpg"
+    "poster": "https://image.tmdb.org/t/p/w500/v8f2vj5ZKqH4z0Q1DslNoNrCKHl.jpg",
+    "ship": "PahnFond"
   },
   {
     "year": "2026",
@@ -2810,7 +2974,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://cdn.glspotlight.com/series/posters/dangerous-queen-gl-spotlight.webp?v=1777769149"
+    "poster": "https://cdn.glspotlight.com/series/posters/dangerous-queen-gl-spotlight.webp?v=1777769149",
+    "ship": null
   },
   {
     "year": "2026",
@@ -2827,7 +2992,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w342/htzai7TWhhWBGe5IW8TbpgGNTT3.jpg"
+    "poster": "https://image.tmdb.org/t/p/w342/htzai7TWhhWBGe5IW8TbpgGNTT3.jpg",
+    "ship": null
   },
   {
     "year": "2027",
@@ -2844,7 +3010,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": null
+    "poster": null,
+    "ship": null
   },
   {
     "year": "2027",
@@ -2861,7 +3028,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w780//1vjwLjUlOLsDJkQ6AhGE63rIH79.jpg"
+    "poster": "https://image.tmdb.org/t/p/w780//1vjwLjUlOLsDJkQ6AhGE63rIH79.jpg",
+    "ship": null
   },
   {
     "year": "2027",
@@ -2878,7 +3046,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://www.glvietsubz.net/wp-content/uploads/Shades-The-Series-Season-2.webp"
+    "poster": "https://www.glvietsubz.net/wp-content/uploads/Shades-The-Series-Season-2.webp",
+    "ship": null
   },
   {
     "year": "2027",
@@ -2895,7 +3064,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": null
+    "poster": null,
+    "ship": "JanJingJing"
   },
   {
     "year": "2027",
@@ -2912,7 +3082,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://media.gl-source.com/content-posters/1793701276634-wkb7xi.webp"
+    "poster": "https://media.gl-source.com/content-posters/1793701276634-wkb7xi.webp",
+    "ship": "WaifhaTonkhaw"
   },
   {
     "year": "2027",
@@ -2929,7 +3100,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://cdn.prod.website-files.com/6732f9bb668f1d81da367115/6a508fb4a66ed34fa92ab380_Always-Remember-gl.webp"
+    "poster": "https://cdn.prod.website-files.com/6732f9bb668f1d81da367115/6a508fb4a66ed34fa92ab380_Always-Remember-gl.webp",
+    "ship": null
   },
   {
     "year": "2027",
@@ -2946,7 +3118,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.pinimg.com/474x/a7/e2/70/a7e27018c644a5dd96c99a50c0fc3d33.jpg"
+    "poster": "https://i.pinimg.com/474x/a7/e2/70/a7e27018c644a5dd96c99a50c0fc3d33.jpg",
+    "ship": "EmiBonnie"
   },
   {
     "year": "2027",
@@ -2963,7 +3136,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://media.fstatic.com/qjj1CZpX9nq4lrvJZ-AFeYbZcVc=/322x478/smart/filters:format(webp)/media/movies/covers/2023/04/FtmOP_uaMAAaF67.jpg"
+    "poster": "https://media.fstatic.com/qjj1CZpX9nq4lrvJZ-AFeYbZcVc=/322x478/smart/filters:format(webp)/media/movies/covers/2023/04/FtmOP_uaMAAaF67.jpg",
+    "ship": "KapookCiize"
   },
   {
     "year": "2027",
@@ -2980,7 +3154,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/4e32vQ_4c.jpg"
+    "poster": "https://i.mydramalist.com/4e32vQ_4c.jpg",
+    "ship": null
   },
   {
     "year": "2027",
@@ -2997,7 +3172,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/d02A2g_4c.jpg"
+    "poster": "https://i.mydramalist.com/d02A2g_4c.jpg",
+    "ship": null
   },
   {
     "year": "2027",
@@ -3014,7 +3190,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://pub-d759bfe39b184d4ea262bef1754f4bcc.r2.dev/star-avatars/series/cmw0vlihl000007jugkeihpvm"
+    "poster": "https://pub-d759bfe39b184d4ea262bef1754f4bcc.r2.dev/star-avatars/series/cmw0vlihl000007jugkeihpvm",
+    "ship": "ViewMim"
   },
   {
     "year": "2027",
@@ -3031,7 +3208,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://digitalmore.co/wp-content/uploads/2026/11/gmm2027-16-821x1024.jpeg"
+    "poster": "https://digitalmore.co/wp-content/uploads/2026/11/gmm2027-16-821x1024.jpeg",
+    "ship": "MilkLove"
   },
   {
     "year": "2027",
@@ -3048,7 +3226,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://nomundinhodogl.com/wp-content/uploads/2026/09/did-you-know.jpg.webp"
+    "poster": "https://nomundinhodogl.com/wp-content/uploads/2026/09/did-you-know.jpg.webp",
+    "ship": null
   },
   {
     "year": "2027",
@@ -3065,7 +3244,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://artworks.thetvdb.com/banners/v4/series/484710/posters/6aeb373997414.jpg"
+    "poster": "https://artworks.thetvdb.com/banners/v4/series/484710/posters/6aeb373997414.jpg",
+    "ship": "PahnFond"
   },
   {
     "year": "2027",
@@ -3082,7 +3262,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://glthai.com/wp-content/uploads/20261103-gmmtv-Lost-In-Your-Eyes.webp"
+    "poster": "https://glthai.com/wp-content/uploads/20261103-gmmtv-Lost-In-Your-Eyes.webp",
+    "ship": "NamtanFilm"
   },
   {
     "year": "2027",
@@ -3099,7 +3280,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://girlsloveplay.com/assets/images/noticias/love-in-the-fast-lane-faye-atom-iqiyi-2027.jpg"
+    "poster": "https://girlsloveplay.com/assets/images/noticias/love-in-the-fast-lane-faye-atom-iqiyi-2027.jpg",
+    "ship": null
   },
   {
     "year": "2027",
@@ -3116,7 +3298,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://images.gl-central.com/posters/Love's%20Echoes.png"
+    "poster": "https://images.gl-central.com/posters/Love's%20Echoes.png",
+    "ship": null
   },
   {
     "year": "2027",
@@ -3133,7 +3316,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://nomundinhodogl.com/wp-content/uploads/2026/11/Gmm-tv-series.webp"
+    "poster": "https://nomundinhodogl.com/wp-content/uploads/2026/11/Gmm-tv-series.webp",
+    "ship": "JanJingJing"
   },
   {
     "year": "2027",
@@ -3150,7 +3334,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://cloudimages2.broadwayworld.com/upload13/2469245/30_Safety%20Flirt%20%E0%B8%AB%E0%B9%89%E0%B8%B2%E0%B8%A1%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B9%83%E0%B8%81%E0%B8%A5%E0%B9%89%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B8%81%E0%B8%B3%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%97%E0%B8%B3%E0%B8%87%E0%B8%B2%E0%B8%99.jpg?format=auto&width=800"
+    "poster": "https://cloudimages2.broadwayworld.com/upload13/2469245/30_Safety%20Flirt%20%E0%B8%AB%E0%B9%89%E0%B8%B2%E0%B8%A1%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B9%83%E0%B8%81%E0%B8%A5%E0%B9%89%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B8%81%E0%B8%B3%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%97%E0%B8%B3%E0%B8%87%E0%B8%B2%E0%B8%99.jpg?format=auto&width=800",
+    "ship": null
   },
   {
     "year": "2027",
@@ -3167,7 +3352,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/bv3W7E_4f.jpg"
+    "poster": "https://i.mydramalist.com/bv3W7E_4f.jpg",
+    "ship": null
   },
   {
     "year": "2027",
@@ -3184,7 +3370,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://girlsloveplay.com/assets/images/noticias/sweet-bond-apple-mim-iqiyi-2027.jpg"
+    "poster": "https://girlsloveplay.com/assets/images/noticias/sweet-bond-apple-mim-iqiyi-2027.jpg",
+    "ship": "AppleMim"
   },
   {
     "year": "2027",
@@ -3201,7 +3388,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/m00Bx0_4f.jpg"
+    "poster": "https://i.mydramalist.com/m00Bx0_4f.jpg",
+    "ship": null
   },
   {
     "year": "2027",
@@ -3218,7 +3406,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://dramalatam.com/wp-content/uploads/2026/12/villain-star-500x650.webp"
+    "poster": "https://dramalatam.com/wp-content/uploads/2026/12/villain-star-500x650.webp",
+    "ship": null
   },
   {
     "year": "2027",
@@ -3235,7 +3424,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": null
+    "poster": null,
+    "ship": null
   },
   {
     "year": "2027",
@@ -3252,7 +3442,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": null
+    "poster": null,
+    "ship": "FreenBecky"
   },
   {
     "year": "2027",
@@ -3269,7 +3460,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://images.sapphicsignal.com/img/15f1bb5f5523a2bff1892339c1cc120c3b0ca4a6d14b01d8a50256b68c7f97f7.jpg"
+    "poster": "https://images.sapphicsignal.com/img/15f1bb5f5523a2bff1892339c1cc120c3b0ca4a6d14b01d8a50256b68c7f97f7.jpg",
+    "ship": null
   },
   {
     "year": "2027",
@@ -3286,7 +3478,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/jBdLw_3f.jpg"
+    "poster": "https://i.mydramalist.com/jBdLw_3f.jpg",
+    "ship": null
   },
   {
     "year": "2027",
@@ -3303,7 +3496,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": null
+    "poster": null,
+    "ship": "LMSY"
   },
   {
     "year": "2027",
@@ -3320,7 +3514,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://aznovel.com/wp-content/uploads/2026/06/Lucky_One_By_Zezeho-1.jpeg"
+    "poster": "https://aznovel.com/wp-content/uploads/2026/06/Lucky_One_By_Zezeho-1.jpeg",
+    "ship": null
   },
   {
     "year": "2027",
@@ -3337,7 +3532,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://nomundinhodogl.com/wp-content/uploads/2026/11/Tok-Truan.jpg"
+    "poster": "https://nomundinhodogl.com/wp-content/uploads/2026/11/Tok-Truan.jpg",
+    "ship": "AndaLookkaew"
   },
   {
     "year": "2027",
@@ -3354,7 +3550,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://sozai.app/wp-content/uploads/maxresdefault-19066-768x432.jpg"
+    "poster": "https://sozai.app/wp-content/uploads/maxresdefault-19066-768x432.jpg",
+    "ship": null
   },
   {
     "year": "2027",
@@ -3371,7 +3568,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/YAY67A_4c.jpg?v=1"
+    "poster": "https://i.mydramalist.com/YAY67A_4c.jpg?v=1",
+    "ship": null
   },
   {
     "year": "Sin fecha",
@@ -3388,7 +3586,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://media.fstatic.com/GuYkeAn4q2Wz6ipR-ApC5HKzvn8=/fit-in/400x400/filters:fill(blur):format(jpeg)/media/movies/covers/2025/04/GpPMBuBXYAEXbMv.jfif"
+    "poster": "https://media.fstatic.com/GuYkeAn4q2Wz6ipR-ApC5HKzvn8=/fit-in/400x400/filters:fill(blur):format(jpeg)/media/movies/covers/2025/04/GpPMBuBXYAEXbMv.jfif",
+    "ship": "FreenBecky"
   },
   {
     "year": "Sin fecha",
@@ -3405,7 +3604,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://dramalatam.com/wp-content/uploads/2025/04/dream-mind-724x1024.jpg"
+    "poster": "https://dramalatam.com/wp-content/uploads/2025/04/dream-mind-724x1024.jpg",
+    "ship": null
   },
   {
     "year": "Sin fecha",
@@ -3417,12 +3617,13 @@ export const titles = [
     "watchOn": "Por confirmar",
     "watchSource": "Sin plataforma oficial localizada",
     "synopsis": null,
-    "pairing": null,
+    "pairing": "Nine / Kaimook",
     "premiereDate": null,
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/AB5bo3_4f.jpg"
+    "poster": "https://i.mydramalist.com/AB5bo3_4f.jpg",
+    "ship": null
   },
   {
     "year": "Cancelada",
@@ -3434,12 +3635,13 @@ export const titles = [
     "watchOn": "Por confirmar",
     "watchSource": "https://MyDramaList.com/list/LZ8wE264",
     "synopsis": null,
-    "pairing": null,
+    "pairing": "Aoom / Meena",
     "premiereDate": null,
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/0wbjZk_4f.jpg"
+    "poster": "https://i.mydramalist.com/0wbjZk_4f.jpg",
+    "ship": "MeenaAoom"
   },
   {
     "year": "Cancelada",
@@ -3451,12 +3653,13 @@ export const titles = [
     "watchOn": "Por confirmar",
     "watchSource": "https://MyDramaList.com/list/LZ8wE264",
     "synopsis": null,
-    "pairing": null,
+    "pairing": "Grace / Yoko",
     "premiereDate": null,
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": null
+    "poster": null,
+    "ship": null
   },
   {
     "year": "Cancelada",
@@ -3473,7 +3676,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w276_and_h350_face/bd2qEgQFXhJuKiBysljSU3b0sH4.jpg"
+    "poster": "https://image.tmdb.org/t/p/w276_and_h350_face/bd2qEgQFXhJuKiBysljSU3b0sH4.jpg",
+    "ship": null
   },
   {
     "year": "Cancelada",
@@ -3490,7 +3694,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/nOlEkQ_4c.jpg"
+    "poster": "https://i.mydramalist.com/nOlEkQ_4c.jpg",
+    "ship": null
   },
   {
     "year": "Cancelada",
@@ -3502,12 +3707,13 @@ export const titles = [
     "watchOn": "Por confirmar",
     "watchSource": "https://MyDramaList.com/list/LZ8wE264",
     "synopsis": "Mai-Tree, una abogada exitosa, tiene desde niña la capacidad de congelar el tiempo diez minutos cada día.",
-    "pairing": null,
+    "pairing": "Ant / Nut",
     "premiereDate": null,
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/mOXkQ3_4f.jpg"
+    "poster": "https://i.mydramalist.com/mOXkQ3_4f.jpg",
+    "ship": null
   },
   {
     "year": "Cancelada",
@@ -3524,7 +3730,8 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://image.tmdb.org/t/p/w1280/bXfsgqQFjUTGndHVTezXrblvOfy.jpg"
+    "poster": "https://image.tmdb.org/t/p/w1280/bXfsgqQFjUTGndHVTezXrblvOfy.jpg",
+    "ship": null
   },
   {
     "year": "Cancelada",
@@ -3541,6 +3748,7 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.mydramalist.com/81K72d_4c.jpg?v=1"
+    "poster": "https://i.mydramalist.com/81K72d_4c.jpg?v=1",
+    "ship": null
   }
-];
+]
