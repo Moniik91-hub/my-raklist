@@ -166,3 +166,4 @@ body{overflow-x:hidden}
 .tabs{display:flex;gap:8px;margin:14px 0}.tabs button{flex:1}
 .tabs button.active{background:#d4af37;color:#1a0b2e}
 .filters select{background:#2a1450;color:#fff;border:1px solid #d4af37;border-radius:999px;padding:10px}
+.filters select{background:#2a1450!important;color:#fff!important}
