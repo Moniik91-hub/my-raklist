@@ -124,8 +124,8 @@ useEffect(async () => { supabase.auth.getUser().then(async ({data}) => { setUser
       <div className="filters">
         <select value={type} onChange={e=>setType(e.target.value)}><option value="todos">Series y películas</option><option value="serie">Series</option><option value="película">Películas</option><option value="miniserie">Miniseries</option></select>
 <select value={pair} onChange={e=>setPair(e.target.value)}><option value="todas">Todas las parejas</option>{[...new Set(titles.map(t=>t.ship).filter(Boolean))].sort().map(p=><option key={p} value={p}>{p}</option>)}</select>
-<select value={sort} onChange={e=>setSort(e.target.value)}><option value="relevancia">Relevancia</option><option value="az">A-Z</option><option value="za">Z-A</option><option value="fecha">Fecha de emisión: recientes</option><option value="fecha-vieja">Fecha de emisión: antiguas</option></select>      </div>
-{section==='asiatico'&&<select value={country} onChange={e=>setCountry(e.target.value)}><option value="todos">Todos los países</option>{[...new Set(titles.map(t=>t.country).filter(c=>c&&c!=='Tailandia'))].sort().map(c=><option key={c} value={c}>{c}</option>)}</select>}
+<select value={sort} onChange={e=>setSort(e.target.value)}><option value="relevancia">Relevancia</option><option value="az">A-Z</option><option value="za">Z-A</option><option value="fecha">Fecha de emisión: recientes</option><option value="fecha-vieja">Fecha de emisión: antiguas</option></select> {section==='asiatico'&&<select value={country} onChange={e=>setCountry(e.target.value)}><option value="todos">Todos los países</option>{[...new Set(titles.map(t=>t.country).filter(c=>c&&c!=='Tailandia'))].sort().map(c=><option key={c} value={c}>{c}</option>)}</select>}     </div>
+
       <p>{filtered.length} títulos</p>
             <section className="grid">
         {filtered.map(title => {
