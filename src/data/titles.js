@@ -4425,7 +4425,7 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": null,
+    "poster": "https://image.tmdb.org/t/p/w500/qBQl7x6qSqeuYdgq7rkctm1L4gW.jpg",
     "ship": null,
     "country": "Corea"
   },
