@@ -4331,7 +4331,7 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://m.media-amazon.com/images/M/MV5BODYxNDg2NzQtMDczNC00MzNhLWEwOGEtYjVkZmFhMmIxMTFiXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZGE0NTBmZjMtMmY0OS00MzFjLTk0ODQtZjU0YTkzN2I2OTFkXkEyXkFqcGc@._V1_.jpg",
     "ship": null,
     "country": "Corea"
   },
