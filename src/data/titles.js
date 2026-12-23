@@ -3290,7 +3290,7 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://i.pinimg.com/474x/a7/e2/70/a7e27018c644a5dd96c99a50c0fc3d33.jpg",
+    "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmBbK4PCIPX7aIGvw7c5ogfrC1_pXXUr6yJSawmY0ezY-c_YdVU1dj0tQ&s=10",
     "ship": "EmiBonnie",
     "country": "Tailandia"
   },
