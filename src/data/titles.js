@@ -4160,7 +4160,7 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://wiki.d-addicts.com/images/thumb/5/50/OtonaNatte.jpg/340px-OtonaNatte.jpg",
+    "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/8/7/4/8/3/1387483-even-though-were-adults-0-600-0-900-crop.jpg?v=e0e96dcaca",
     "ship": null,
     "country": "Japón"
   },
@@ -4179,7 +4179,7 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": null,
+    "poster": "https://static.wikia.nocookie.net/yuripedia/images/5/5b/Stardust_Telepath_%28live_action_visual_1%29.jpg/revision/latest/scale-to-width/360?cb=20260121154222",
     "ship": null,
     "country": "Japón"
   },
@@ -4198,7 +4198,7 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": null,
+    "poster": "https://m.media-amazon.com/images/M/MV5BODYxNDg2NzQtMDczNC00MzNhLWEwOGEtYjVkZmFhMmIxMTFiXkEyXkFqcGc@._V1_.jpg",
     "ship": null,
     "country": "Corea"
   },
@@ -4217,7 +4217,7 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": null,
+    "poster": "https://static.wikia.nocookie.net/drama/images/e/e8/Am_I_the_Only_One_with_Butterflies.jpg/revision/latest?cb=20190904144803&path-prefix=es",
     "ship": null,
     "country": "Corea"
   },
@@ -4236,7 +4236,7 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": null,
+    "poster": "https://static.wikia.nocookie.net/drama/images/0/03/My_Dear_Friend-Youtube-2019-02.jpg/revision/latest?cb=20200425024042&path-prefix=es",
     "ship": null,
     "country": "Corea"
   },
@@ -4255,7 +4255,7 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": null,
+    "poster": "https://i.mydramalist.com/BbZY7f.jpg",
     "ship": null,
     "country": "Corea"
   },
@@ -4312,7 +4312,7 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": null,
+    "poster": "https://m.media-amazon.com/images/M/MV5BODYxNDg2NzQtMDczNC00MzNhLWEwOGEtYjVkZmFhMmIxMTFiXkEyXkFqcGc@._V1_.jpg",
     "ship": null,
     "country": "Corea"
   },
@@ -4331,7 +4331,7 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": null,
+    "poster": "https://m.media-amazon.com/images/M/MV5BODYxNDg2NzQtMDczNC00MzNhLWEwOGEtYjVkZmFhMmIxMTFiXkEyXkFqcGc@._V1_.jpg",
     "ship": null,
     "country": "Corea"
   },
@@ -4350,7 +4350,7 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": null,
+    "poster": "https://i.ytimg.com/vi/XHoxlMG_fCg/hq720.jpg?sqp=-oaymwEXCK4FEIIDSFryq4qpAwkIARUAAIhCGAGi85f_Aw4Ip-3ksAYY4OoEIOCoAQ==&rs=AOn4CLB008TfX513ksJqUtSL78hIj26Xyg",
     "ship": null,
     "country": "Corea"
   },
