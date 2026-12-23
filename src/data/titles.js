@@ -4006,6 +4006,7 @@ export const titles = [
     "premiereDate": "2015-11-07",
     "airing": false,
     "airingDay": null,
+    
     "airingTimeTH": null,
     "poster": "https://image.tmdb.org/t/p/w500/qmQqRCHIdlQvnbFG3xh4OnkznVJ.jpg",
     "ship": null,
@@ -4064,7 +4065,7 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://pics.filmaffinity.com/futari_escape-423357177-large.jpg",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNGQyYzIzOWMtZTNjZC00ZDRlLWEwY2YtOWUyZTk3YzFiOGU0XkEyXkFqcGc@._V1_.jpg",
     "ship": null,
     "country": "Japón"
   },
@@ -4102,7 +4103,7 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://wiki.d-addicts.com/images/thumb/8/85/Chaser_Game_W.jpg/340px-Chaser_Game_W.jpg",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZWQ0MGVlZTEtNTU2My00MzliLTgzMTgtMDAyNGFjYjYxNWM3XkEyXkFqcGc@._V1_.jpg",
     "ship": null,
     "country": "Japón"
   },
@@ -4121,7 +4122,7 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://wiki.d-addicts.com/images/thumb/8/85/AyakaHiroko.jpg/340px-AyakaHiroko.jpg",
+    "poster": "https://i.mydramalist.com/4eNDEk_4f.jpg",
     "ship": null,
     "country": "Japón"
   },
@@ -4140,7 +4141,7 @@ export const titles = [
     "airing": false,
     "airingDay": null,
     "airingTimeTH": null,
-    "poster": "https://pics.filmaffinity.com/call_me_by_no_name-377287830-mmed.jpg",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNGE3MjU4OTgtNzExZC00YzViLWE1M2EtN2I3ZTgxOTc0Zjg2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
     "ship": null,
     "country": "Japón"
   },
